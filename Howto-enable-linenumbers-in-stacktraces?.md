@@ -2,4 +2,4 @@ To enable line numbering in your stacktraces add the following option to your **
 
     <useLineNumbers>true</useLineNumbers>
 
-Please note, that linenumbers come with a slight runtime and compile performance penalty, because additional instructions are inserted into the final executable.
+Please note, that linenumbers come with a slight runtime and compile time performance penalty, because additional instructions are inserted into the final executable.
