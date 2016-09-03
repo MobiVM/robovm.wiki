@@ -1,5 +1,7 @@
 ##2.2.0
-* Initial support for launching on iOS 10 devices via XCode 8 beta.
+* Initial support for launching on iOS 10 devices via XCode 8 beta. (@CoderBaron)
+* Updated libimobiledevice to latest version. (@CoderBaron)
+* Added native methods for getFloat/putFloat, getBoolean/putBoolean of sun.misc.Unsafe (@lew487)
 
 ##2.1.0
 * Linenumbering via shadow frames, see [[Howto enable linenumbers in stacktraces?]
