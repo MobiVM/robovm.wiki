@@ -1,4 +1,5 @@
 * **[[Developer Guide]]**
+* [[Changelog]]
 * **What we're currently working on and where you can help**
  * [[RoboPods bindings to 3rd party libraries]]
  * [[iOS 10 compatibility]]
