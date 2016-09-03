@@ -4,6 +4,6 @@ RoboPods are a collection of bindings to existing popular iOS frameworks. The bi
 ##Installation
 Currently RoboPods need to be compiled from source, head over to the repository under https://github.com/MobiDevelop/robovm-robopods and follow the instructions for compiling
 
-##Howto help
+##How-To Help
 * Test the existing bindings and report back your success or failures
 * Create additional bindings that are currently missing
