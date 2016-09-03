@@ -4,7 +4,7 @@
 * Added native methods for getFloat/putFloat, getBoolean/putBoolean of sun.misc.Unsafe (@lew487)
 
 ##2.1.0
-* Linenumbering via shadow frames, see [[Howto enable linenumbers in stacktraces?]]
+* Linenumbering via shadow frames, see [[How-To enable linenumbers in stacktraces?]]
 
 ##2.0.0
 * Initial release, based on the last RoboVM OSS release 1.8.0
