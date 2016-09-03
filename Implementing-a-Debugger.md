@@ -14,3 +14,8 @@ https://github.com/MobiDevelop/robovm/blob/master/compiler/vm/core/src/hooks.c
 hooks.c implements it's own debugging protocol, on top of which a JDWP debugger has to be implemented.
 
 A simple server for the debugging protocol can be found at https://github.com/florianf/robovm/commit/1b23a00587aee1fe04a21e21296125dd9b5f15aa
+
+##How-To help
+* Implement a stub JDWP debugging server
+* Implement a stub debugging component which interacts with the running RoboVM application
+* Extend the ShadowFrame implementation for passing of local and global variable informations
