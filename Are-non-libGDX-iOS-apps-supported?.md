@@ -1,0 +1,1 @@
+Non libGDX apps should work, but are not tested as well as pure libGDX apps. XCode InterfaceBuilder integration is currently missing, since it was a closed-source RoboVM extension.
