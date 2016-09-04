@@ -14,7 +14,8 @@ The original RoboVM documentation has a nice introduction to the binding mechani
 ##Tips & Tricks
 * CGRect and CGSize method parameters should always be annotated with the by @ByVal annotation.
 * Bro doesn't support `float`, always use a `double` annotated with `@MachineSizedFloat`
-* Example     
+
+###Simple example   
 ```
 @Method(selector = "asImageWithSize:andScale:")
 public native UIImage asImageWithSize(@ByVal CGSize maximumSize, @MachineSizedFloat double scale);
