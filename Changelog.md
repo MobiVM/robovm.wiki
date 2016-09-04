@@ -1,3 +1,6 @@
+##2.3.0 (Current trunk)
+* Update CocoaTouch Foundation classes to iOS 10
+
 ##2.2.0
 * Initial support for launching on iOS 10 devices via XCode 8 beta. (@CoderBaron)
 * Updated libimobiledevice to latest version. (@CoderBaron)
