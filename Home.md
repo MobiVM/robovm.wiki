@@ -9,4 +9,4 @@
  * [[How-To enable linenumbers in stacktraces?]]
  * [[Is there a debugger available?]]
  * [[How are bindings to existing native libraries generated?]]
- * Can RoboVM be built on Linux: **Yes**
+ * Can RoboVM be built on Linux? **Yes**
