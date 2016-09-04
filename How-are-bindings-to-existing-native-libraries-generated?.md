@@ -12,7 +12,7 @@ For small to medium sized libraries it maybe feasible to write the bindings manu
 The original RoboVM documentation has a nice introduction to the binding mechanism used by RoboVm http://docs.robovm.com/advanced-topics/bro.html
 
 ##Tips & Tricks
-* `CGRect` and `CGSize` method parameters should always be annotated with the by `@ByVal` annotation.
+* `CGRect` and `CGSize` method parameters should always be annotated with the `@ByVal` annotation.
 * Bro doesn't support `float`, always use a `double` annotated with `@MachineSizedFloat`
 
 ###Simple example   
