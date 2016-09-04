@@ -10,3 +10,6 @@ For some examples of YAML mapping files take a look at the config files for the 
 For small to medium sized libraries it maybe feasible to write the bindings manually. For a simple example binding take a look at the bindings to the SVGgh library https://github.com/florianf/robopod-ghs-svg.
 
 The original RoboVM documentation has a nice introduction to the binding mechanism used by RoboVm http://docs.robovm.com/advanced-topics/bro.html
+
+##Tips & Tricks
+* CGRect and CGSize method parameters should always be annotated with the by @ByVal annotation
