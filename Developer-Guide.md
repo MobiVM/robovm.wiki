@@ -5,7 +5,11 @@ This is a fork of the [last open-source release of RoboVM](https://github.com/ro
  * `compiler/` contains the compiler infrastructure and code to package and launch apps on
    Linux, Mac OS X and iOS. It also contains the native code of the VM.
     * `compiler/cocoatouch` contains the Bro bindings to the CocoaTouch library.
-    * `compiler/compiler` contains the Java side of the compiler.
+    * `compiler/compiler` contains the Java classes of the compiler.
+    * `compiler/libimobiledevice` contains the native code and SWIG Java bindings for launching apps on devices.
+    * `compiler/llvm` contains the native LLVM libary and the SWIG Java bindings. Currently a git revision somewhere between LLVM 3.4 and LLVM 3.5 is used.
+    * `compiler/objc` contains the Bro bindings for the ObjectiveC libray.
+    * `compiler/rt` contains the Java standard library implementation for RoboVM. It also contains some external dependencies pulled from the Android Open Source Project, SQLite, etc.
  * `dist/` packages everything in `compiler/` into two artifacts used by IDE plugins and
    the Gradle plugin
  * `plugins/` contains the Gradle, Eclipse and IDEA plugins, as well as the templates
