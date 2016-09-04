@@ -9,7 +9,8 @@ This is a fork of the [last open-source release of RoboVM](https://github.com/ro
     * `compiler/libimobiledevice` contains the native code and SWIG Java bindings for launching apps on devices.
     * `compiler/llvm` contains the native LLVM libary and the SWIG Java bindings. Currently a git revision somewhere between LLVM 3.4 and LLVM 3.5 is used.
     * `compiler/objc` contains the Bro bindings for the ObjectiveC libray.
-    * `compiler/rt` contains the Java standard library implementation for RoboVM. It also contains some external dependencies pulled from the Android Open Source Project, SQLite, etc.
+    * `compiler/rt` contains the Java standard library implementation for RoboVM. It also contains some external dependencies pulled from the Android Open Source Project, SQLite, Apache HTTP Client etc.
+    * `compiler/vm` contains the RoboVM native virtual machine. It's mostly written in C with some small parts in C++ and ObjectiveC. 
  * `dist/` packages everything in `compiler/` into two artifacts used by IDE plugins and
    the Gradle plugin
  * `plugins/` contains the Gradle, Eclipse and IDEA plugins, as well as the templates
