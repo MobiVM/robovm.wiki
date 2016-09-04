@@ -4,8 +4,8 @@ This is a fork of the [last open-source release of RoboVM](https://github.com/ro
 
  * `compiler/` contains the compiler infrastructure and code to package and launch apps on
    Linux, Mac OS X and iOS. It also contains the native code of the VM.
- ** `compiler/cocoatouch` contains the Bro bindings to the CocoaTouch library.
- ** `compiler/compiler` contains the Java side of the compiler.
+    * `compiler/cocoatouch` contains the Bro bindings to the CocoaTouch library.
+    * `compiler/compiler` contains the Java side of the compiler.
  * `dist/` packages everything in `compiler/` into two artifacts used by IDE plugins and
    the Gradle plugin
  * `plugins/` contains the Gradle, Eclipse and IDEA plugins, as well as the templates
