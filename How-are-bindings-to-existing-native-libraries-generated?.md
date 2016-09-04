@@ -12,8 +12,6 @@ For small to medium sized libraries it maybe feasible to write the bindings manu
 The original RoboVM documentation has a nice introduction to the binding mechanism used by RoboVm http://docs.robovm.com/advanced-topics/bro.html
 
 ##Tips & Tricks
-* CGRect and CGSize method parameters should always be annotated with the by @ByVal annotation. F.ex: `
-`
-@Method(selector = "asImageWithSize:andScale:")
-public native UIImage asImageWithSize(@ByVal CGSize maximumSize, @MachineSizedFloat double scale);
-`
+* CGRect and CGSize method parameters should always be annotated with the by @ByVal annotation. F.ex:
+    @Method(selector = "asImageWithSize:andScale:")
+    public native UIImage asImageWithSize(@ByVal CGSize maximumSize, @MachineSizedFloat double scale);
