@@ -23,7 +23,7 @@ This fork is meant to be used with [libGDX](https://github.com/libgdx/libgdx/). 
 iOS apps have not been tested against it. Use at your own risk.
 
 # Building
-You will need the following dependencies installed (iOS only, never tried Linux):
+You will need the following dependencies for MacOS X ([Linux](https://github.com/MobiDevelop/robovm/wiki/Can-RoboVM-be-built-on-Linux%3F)] installed:
 
  * JDK
  * Maven
