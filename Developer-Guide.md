@@ -23,7 +23,7 @@ This fork is meant to be used with [libGDX](https://github.com/libgdx/libgdx/). 
 iOS apps have not been tested against it. Use at your own risk.
 
 # Building
-You will need the following dependencies for MacOS X ([Linux](https://github.com/MobiDevelop/robovm/wiki/Can-RoboVM-be-built-on-Linux%3F)] installed:
+You will need the following dependencies for MacOS X installed:
 
  * JDK
  * Maven
@@ -34,6 +34,11 @@ You will need the following dependencies for MacOS X ([Linux](https://github.com
  * autoconf, install via `brew install autoconf` on Mac OS X
  * automake, install via `brew install automake` on Mac OS X
  * libtool, install via `brew install libtool` on Mac OS X
+
+Compiling on Linux (Ubuntu 14.04, gcc 4.8) works. Besides the obvious pacakges (cmake, maven, gcc, g++, autotools), the following additional packages are also needed:
+ * g++-multilib
+ * gcc-multilib
+ * libcap-dev
 
 To build RoboVM locally, execute the `build.sh` script in the root folder. This
 will
