@@ -1,5 +1,7 @@
 ##2.3.0 (Current trunk)
-* Update CocoaTouch Foundation classes to iOS 10
+* Update CocoaTouch Foundation classes to iOS 10 (@CoderBaron)
+* Update UIKit classes to iOS 10 (@CoderBaron)
+* Support for launching simulators with XCode 8 and iOS 10
 
 ##2.2.0
 * Initial support for launching on iOS 10 devices via XCode 8 beta. (@CoderBaron)
