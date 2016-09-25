@@ -9,7 +9,7 @@
  * [[Are non libGDX iOS apps supported?]]
  * [[How-To enable linenumbers in stacktraces?]]
  * [[Is there a debugger available?]]
- * [[How are bindings to existing native libraries generated?]]
+ * [[How are bindings to existing native frameworks generated?]]
  * [[Who is behind this project?]]
  * [[Are there any alternatives to RoboVM?]]
  * [[Can RoboVM be built on Linux?]]
