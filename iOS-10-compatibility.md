@@ -2,7 +2,9 @@
 RoboVM currently fully supports deploying Apps to iOS 10 devices and simulators.
 
 ##iOS 10 Libraries
-The CocoaTouch Foundation library was already updated to iOS 10 in version 2.2.0. UIKit followed in the 2.2.1 Snapshot, for details consult the [[Changelog]]
+Currently the CocoaTouch Foundation and the UIKit libraries are updated to the iOS 10 version.
+You can use all other frameworks, but the added methods for iOS 10 aren't supported.
+For details consult the [[Changelog]]
 
 ##How-To Help
 * Update the missing frameworks to iOS 10
