@@ -5,7 +5,6 @@
  * [[iOS 10 and XCode 8 compatibility]]
  * [[Implementing a Debugger]]
 * F.A.Q.
- * [[Is XCode 8 and iOS 10 supported?]]
  * [[Are non libGDX iOS apps supported?]]
  * [[How-To enable linenumbers in stacktraces?]]
  * [[Is there a debugger available?]]
