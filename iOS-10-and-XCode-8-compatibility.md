@@ -7,8 +7,6 @@ To get XCode 8 and iOS 10 compatibility install the current Snapshot release 2.2
 * [Eclipse plugin snapshot update URL](http://robovm.mobidevelop.com/downloads/snapshots/eclipse)
 * [IntelliJ IDEA plugin snapshot builds](http://robovm.mobidevelop.com/downloads/snapshots/idea)
 
-**Attention: Launching a simulator with XCode 8.1 currently requires building from source!**
-
 ##iOS 10 Libraries
 Currently the CocoaTouch Foundation and the UIKit libraries are updated to the iOS 10 version.
 You can use all other frameworks, but the added methods for iOS 10 aren't supported.
