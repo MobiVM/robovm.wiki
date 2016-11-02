@@ -52,4 +52,4 @@ That means that the GC Thread (Thread 1) crashed, while the main thread executed
 
 To fix this issue, add a strong ref to the delegate, via f.ex. `cbcManagerInstance.addStrongRef(cbcDelegate)` so it won't be garbage collected on the Java side. The `addStrongRef` method is available for every class that extends `ObjCObject`.
 
-This happens when you pass delegates directly into a constructor, f.ex. `new CBCentralManager(new CBCentralManagerDelegateAdapter(), null);` if the delegate is passed via setDelegate() the strong ref is added automatically.
+This happens when you pass delegates directly into a constructor, f.ex. `new CBCentralManager(new CBCentralManagerDelegateAdapter(), null);` if the delegate is passed via `setDelegate(new CBCentralManagerDelegateAdapter())` the strong ref is added automatically.
