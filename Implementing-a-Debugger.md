@@ -19,6 +19,17 @@ A simple server for the debugging protocol can be found at https://github.com/fl
 ##Current Status
 There is a separate branch console_debugger in which the work takes place. Current focus is in implementing a simple console debugger.
 
+- [x] Connect to soft debugger
+- [x] Handshake
+- [x] Setting breakpoints
+- [x] Getting stack address of current method
+- [ ] Reading stack variables
+- [ ] Reading instance variables
+- [ ] Reading global variables
+- [ ] Debug stepping
+- [ ] Runtime method calls
+- [ ] Runtime new instances, etc.
+- [ ] JDWP Server for IDE integration
 
 ##How-To help
 * Implement a stub JDWP debugging server
