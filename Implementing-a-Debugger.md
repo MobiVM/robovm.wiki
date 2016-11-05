@@ -1,5 +1,5 @@
 ##Status and Plans
-Currently the debugger is in planning stage. We want to use the ShadowFrames implementation for debugging purposes.
+Currently the debugger is in development stage. We want to use the ShadowFrames implementation for debugging purposes.
 
 C-Function:
 https://github.com/MobiDevelop/robovm/blob/master/compiler/vm/core/src/shadowframes.c
@@ -15,6 +15,10 @@ https://github.com/MobiDevelop/robovm/blob/master/compiler/vm/core/src/hooks.c
 hooks.c implements it's own debugging protocol, on top of which a JDWP debugger has to be implemented.
 
 A simple server for the debugging protocol can be found at https://github.com/florianf/robovm/commit/1b23a00587aee1fe04a21e21296125dd9b5f15aa
+
+##Current Status
+There is a separate branch console_debugger in which the work takes place. Current focus is in implementing a simple console debugger.
+
 
 ##How-To help
 * Implement a stub JDWP debugging server
