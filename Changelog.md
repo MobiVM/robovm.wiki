@@ -4,6 +4,7 @@
 * Support for launching simulators with XCode 8 and iOS 10
 * Initialize line numbers correctly to avoid garbage when useLineNumbers is not set
 * Added strip-archives option to reduce size of bundled jars (@intrigus)
+* RoboVM Maven plugin is again available (@samskivert)
 
 ##2.2.0
 * Initial support for launching on iOS 10 devices via XCode 8 beta. (@CoderBaron)
