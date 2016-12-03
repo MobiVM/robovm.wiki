@@ -1,11 +1,13 @@
 ##2.2.1-SNAPSHOT (Current master)
 * Update CocoaTouch Foundation classes to iOS 10 (@CoderBaron)
 * Update UIKit classes to iOS 10 (@CoderBaron)
+* Updated GameKit classes to iOS 10 (@piot-r)
 * Support for launching simulators with XCode 8 and iOS 10 aswell as XCode 8.1 and iOS 10.1
 * Initialize line numbers correctly to avoid garbage when useLineNumbers is not set
 * Added strip-archives option to reduce size of bundled jars (@intrigus)
 * RoboVM Maven plugin is again available (@samskivert)
 * Fix console output (Foundation.log) for iOS 10 devices
+* Fix launching of XCode toolset in some circumstances
 
 ##2.2.0
 * Initial support for launching on iOS 10 devices via XCode 8 beta. (@CoderBaron)
