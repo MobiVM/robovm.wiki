@@ -16,7 +16,7 @@ https://github.com/MobiDevelop/robovm/blob/master/compiler/vm/core/src/hooks.c
 
 Via the Soft-Debugger it's possible to read the values of the stack variables through reading the memory addresses of the global array. The base address of the global array is extracted via parsing the binary.
 
-**The current console debugger implementation only works in eclipse.** It reads eclipse breakpoints at the start of the program, and halts if a breakpoint is hit. All interaction is done via CLI in the eclipse console view. Resuming is currently not supported ;-)
+**The current console debugger implementation only works in eclipse for console projects.** It reads eclipse breakpoints at the start of the program, and halts if a breakpoint is hit. All interaction is done via CLI in the eclipse console view. Resuming is currently not supported ;-)
 
 hooks.c implements it's own debugging protocol, on top of which a JDWP debugger has to be implemented.
 
