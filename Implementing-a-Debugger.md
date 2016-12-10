@@ -26,7 +26,7 @@ There is a separate branch console_debugger in which the work takes place. Curre
 - [x] Connect to soft debugger
 - [x] Handshake
 - [x] Setting breakpoints
-- [x] Getting stack address of current method
+- [x] Getting addresses of stack variables
 - [x] Reading stack variables (unstable)
 - [ ] Reading instance variables
 - [ ] Reading global variables
