@@ -1,3 +1,6 @@
+##Current master
+* Blacklist default simulator names for old 32bit devices
+
 ##2.3.0
 * Update CocoaTouch Foundation classes to iOS 10 (@CoderBaron)
 * Update UIKit classes to iOS 10 (@CoderBaron)
