@@ -17,7 +17,7 @@ This is a fork of the [last open-source release of RoboVM](https://github.com/ro
 
 Note that the groupId of all artifacts has been changed to `com.mobidevelop.robovm` so
 it doesn't collide with the original `org.robovm` groupId. The version has been changed
-to 2.0.0, the current version is 2.2.1-SNAPSHOT. The artifactIds stay the same to make it easier to use with libGDX.
+to 2.0.0, the current version is 2.3.1-SNAPSHOT. The artifactIds stay the same to make it easier to use with libGDX.
 
 This fork is meant to be used with [libGDX](https://github.com/libgdx/libgdx/). Normal
 iOS apps have not been tested against it. Use at your own risk.
