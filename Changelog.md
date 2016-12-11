@@ -1,4 +1,4 @@
-##2.2.1-SNAPSHOT (Current master)
+##2.3.0
 * Update CocoaTouch Foundation classes to iOS 10 (@CoderBaron)
 * Update UIKit classes to iOS 10 (@CoderBaron)
 * Updated GameKit classes to iOS 10 (@piot-r)
