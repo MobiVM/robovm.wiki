@@ -1,5 +1,5 @@
 ##RoboPods
-If your looking for a binding to a popular 3rd party library, it maybe already be done by the RoboPod project. For a list of current supported libraries take a look at: https://github.com/MobiDevelop/robovm-robopods/issues/1
+If you're looking for a binding to a popular 3rd party library, it maybe already be done by the RoboPod project. For a list of current supported libraries take a look at: https://github.com/MobiDevelop/robovm-robopods/issues/1
 
 ##bro-gen
 bro-gen is a Ruby script that generates RoboVM bindings semi-automatically. You need to write a YAML mapping file for the library to generate the binding. For details head over to CoderBaron's fork of bro-gen which works with the current RoboVM version https://github.com/CoderBaron/robovm-bro-gen
