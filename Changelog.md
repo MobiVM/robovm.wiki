@@ -1,5 +1,6 @@
 ##Current master
-* Improved iOS 10 bindings for UIKit, Foundation and Core Frameworks (@dkimitsa)
+* Improved iOS 10 bindings for almost all Framweorks (UIKit, Foundation, Core, Audio, etc.) (@dkimitsa)
+* New Frameworks Messages and User Notifications (@dkimitsa)
 * Support of the @Method annotation on constructors (@dkimitsa)
 * Improved robovm-brogen bindings generator (@dkimitsa)
 * Blacklist default simulator names for old 32bit devices
