@@ -1,4 +1,5 @@
 ##Current master
+* Improved generation of linenumbers for stacktraces via LLVM Metadata (@dkimitsa)
 * Improved iOS 10 bindings for almost all Framweorks (UIKit, Foundation, Core, Audio, etc.) (@dkimitsa)
 * New Frameworks Messages and User Notifications (@dkimitsa)
 * Support of the @Method annotation on constructors (@dkimitsa)
