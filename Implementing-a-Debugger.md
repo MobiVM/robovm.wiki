@@ -1,4 +1,4 @@
-##Status and Plans
+## Status and Plans
 Currently the debugger is in development stage, but not usable for everyday development yet. Currently a console only debugger is present.
 Check out the console_debugger branch https://github.com/MobiDevelop/robovm/tree/console_debugger for the latest version.
 
@@ -7,7 +7,7 @@ The compiler portion of the debugger is currently in the ShadowFramesPlugin. Thi
 Java Compiler Plugin:
 https://github.com/MobiDevelop/robovm/blob/master/compiler/compiler/src/main/java/org/robovm/compiler/plugin/shadowframe/ShadowFramePlugin.java
 
-##Overview
+## Overview
 
 For all addresses of stack-variables a global array is created for every method. This global array contains the address of every stack variable. The address is updated every time the address of the stack variable is changed in LLVM IR.  
 
@@ -20,7 +20,7 @@ Via the Soft-Debugger it's possible to read the values of the stack variables th
 
 hooks.c implements it's own debugging protocol, on top of which a JDWP debugger has to be implemented.
 
-##Current Status
+## Current Status
 There is a separate branch console_debugger in which the work takes place. Current focus is in implementing a simple console debugger.
 
 - [x] Connect to soft debugger
@@ -36,7 +36,7 @@ There is a separate branch console_debugger in which the work takes place. Curre
 - [ ] Runtime new instances, etc.
 - [ ] JDWP Server for IDE integration
 
-##How-To help
+## How-To help
 * Checkout console_debugger branch, give it a spin and test it
 * Make reading of stack variables better, implement resuming or other missing parts
 * Try to get the debugger working with real devices or the simulator
