@@ -1,4 +1,4 @@
-##Current master
+## Current master
 * Brand new XCode project generator + integration in IDEA. XCode Interface Builder support in RoboVM (@dkimitsa)
 * Improved generation of linenumbers for stacktraces via LLVM Metadata (@dkimitsa)
 * Improved iOS 10 bindings for almost all Framweorks (UIKit, Foundation, Core, Audio, etc.) (@dkimitsa)
@@ -7,7 +7,7 @@
 * Improved robovm-brogen bindings generator (@dkimitsa)
 * Blacklist default simulator names for old 32bit devices
 
-##2.3.0
+## 2.3.0
 * Update CocoaTouch Foundation classes to iOS 10 (@CoderBaron)
 * Update UIKit classes to iOS 10 (@CoderBaron)
 * Updated GameKit classes to iOS 10 (@piot-r)
@@ -18,13 +18,13 @@
 * Fix console output (Foundation.log) for iOS 10 devices
 * Fix launching of XCode toolset in some circumstances
 
-##2.2.0
+## 2.2.0
 * Initial support for launching on iOS 10 devices via XCode 8 beta. (@CoderBaron)
 * Updated libimobiledevice to latest version. (@CoderBaron)
 * Added native methods for getFloat/putFloat, getBoolean/putBoolean of sun.misc.Unsafe (@lew487)
 
-##2.1.0
+## 2.1.0
 * Linenumbering via shadow frames, see [[How-To enable linenumbers in stacktraces?]]
 
-##2.0.0
+## 2.0.0
 * Initial release, based on the last RoboVM OSS release 1.8.0
