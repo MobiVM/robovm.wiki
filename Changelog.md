@@ -1,4 +1,5 @@
 ##Current master
+* Brand new XCode project generator + integration in IDEA. XCode Interface Builder support in RoboVM (@dkimitsa)
 * Improved generation of linenumbers for stacktraces via LLVM Metadata (@dkimitsa)
 * Improved iOS 10 bindings for almost all Framweorks (UIKit, Foundation, Core, Audio, etc.) (@dkimitsa)
 * New Frameworks Messages and User Notifications (@dkimitsa)
