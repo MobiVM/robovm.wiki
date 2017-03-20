@@ -5,7 +5,7 @@ Generate project and .m/.h files similar to one available in the commercial 1.14
 
 We've put the command into "build" menu next to Create IPA. iOS module in IDEA has to be selected to make this item enabled.
 
-## Differences to the commercial 1.14 verision
+## Differences to the commercial 1.14 version
 
 * It doesn't monitor file changes -- to have you changes applied please generate project manually
 * As result of 1 it is more stable as 1.14 often just stuck and was not able to generate anything without restart of RoboVM studio
