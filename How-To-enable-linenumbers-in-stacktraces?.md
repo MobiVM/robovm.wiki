@@ -1,3 +1,5 @@
+# Attention: As of 2.3.1-SNAPSHOT release this' isn't necessary anymore!
+
 To enable line numbering in your stacktraces add the following option to your **robovm.xml**: 
 
     <useLineNumbers>true</useLineNumbers>
