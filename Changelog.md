@@ -7,6 +7,8 @@
 * Support of the @Method annotation on constructors (@dkimitsa)
 * Improved robovm-brogen bindings generator (@dkimitsa)
 * Blacklist default simulator names for old 32bit devices
+* Fixed stripArchives in robovm.xml configuration
+* Added dumpIntermediates option to Gradle Plugin DSL
 
 ## 2.3.0
 * Update CocoaTouch Foundation classes to iOS 10 (@CoderBaron)
