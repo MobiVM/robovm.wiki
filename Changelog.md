@@ -1,4 +1,4 @@
-## Current master
+## 2.3.1
 * Fixes for XCode 8.3 / iOS 10.3 linking and simulator launching 
 * Brand new XCode project generator + integration in IDEA. XCode Interface Builder support in RoboVM (@dkimitsa)
 * Improved generation of linenumbers for stacktraces via LLVM Metadata (@dkimitsa)
