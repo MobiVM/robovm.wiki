@@ -6,7 +6,6 @@
   * [[Implementing a Debugger]]
 * F.A.Q.
   * [[Are non libGDX iOS apps supported?]]
-  * [[How-To enable linenumbers in stacktraces?]]
   * [[Is there a debugger available?]]
   * [[How are bindings to existing native frameworks generated?]]
   * [[Who is behind this project?]]
