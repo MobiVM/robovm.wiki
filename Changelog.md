@@ -1,4 +1,4 @@
-## 2.3.1
+## 2.3.1, May 2017
 * Fixes for XCode 8.3 / iOS 10.3 linking and simulator launching 
 * Brand new XCode project generator + integration in IDEA. XCode Interface Builder support in RoboVM (@dkimitsa)
 * Improved generation of linenumbers for stacktraces via LLVM Metadata (@dkimitsa)
@@ -10,7 +10,7 @@
 * Fixed stripArchives in robovm.xml configuration
 * Added dumpIntermediates option to Gradle Plugin DSL
 
-## 2.3.0
+## 2.3.0, November 2016
 * Update CocoaTouch Foundation classes to iOS 10 (@CoderBaron)
 * Update UIKit classes to iOS 10 (@CoderBaron)
 * Updated GameKit classes to iOS 10 (@piot-r)
@@ -21,12 +21,12 @@
 * Fix console output (Foundation.log) for iOS 10 devices
 * Fix launching of XCode toolset in some circumstances
 
-## 2.2.0
+## 2.2.0, August 2016
 * Initial support for launching on iOS 10 devices via XCode 8 beta. (@CoderBaron)
 * Updated libimobiledevice to latest version. (@CoderBaron)
 * Added native methods for getFloat/putFloat, getBoolean/putBoolean of sun.misc.Unsafe (@lew487)
 
-## 2.1.0
+## 2.1.0, May 2016
 * Linenumbering via shadow frames, see [[How-To enable linenumbers in stacktraces?]]
 
 ## 2.0.0
