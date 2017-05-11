@@ -1,1 +1,1 @@
-Currently debugging is not supported by this fork, but there are some plans to bring debugging support back. Take a look at [[Implementing a Debugger]] for the current status and more info.
+Currently debugging is not supported by this fork, but there is work being done to bring back debugging. Take a look at [[Implementing a Debugger]] for the current status and more info.
