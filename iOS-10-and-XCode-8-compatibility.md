@@ -1,8 +1,8 @@
 ## Deployment
-RoboVM currently fully supports deploying Apps to iOS 10 devices and simulators.
+RoboVM currently fully supports deploying Apps to iOS 10.3 devices and simulators.
 
 ## Installation
-To get XCode 8 and iOS 10 compatibility install the stable release 2.3.0 for Eclipse or IntelliJ:
+To get XCode 8.3 and iOS 10.3 compatibility install the stable release 2.3.1 for Eclipse or IntelliJ:
 
 * [Eclipse plugin snapshot update URL](http://robovm.mobidevelop.com/downloads/release/eclipse)
 * [IntelliJ IDEA plugin snapshot builds](http://robovm.mobidevelop.com/downloads/release/idea)
