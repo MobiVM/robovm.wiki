@@ -1,5 +1,5 @@
 ## Current master
-* Gradle: select multiple connected devices by UDID
+* Gradle: select multiple connected devices by UDID (@dthommes)
 
 ## 2.3.1, May 2017
 * Fixes for XCode 8.3 / iOS 10.3 linking and simulator launching 
