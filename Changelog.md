@@ -1,3 +1,6 @@
+## Current master
+* Gradle: select multiple connected devices by UDID
+
 ## 2.3.1, May 2017
 * Fixes for XCode 8.3 / iOS 10.3 linking and simulator launching 
 * Brand new XCode project generator + integration in IDEA. XCode Interface Builder support in RoboVM (@dkimitsa)
