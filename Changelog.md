@@ -2,6 +2,7 @@
 * Gradle: select multiple connected devices by UDID (@dthommes)
 * Add Framework support back, can be built with target type "framework" in robovm.xml (@fwolff)
 * Fix for #140, crashing of void/Runnable blocks that are called from background threads (@fwolff)
+* Exclude some not allowed entitlement keys in iOS binary (@mattia)
 
 ## 2.3.1, May 2017
 * Fixes for XCode 8.3 / iOS 10.3 linking and simulator launching 
