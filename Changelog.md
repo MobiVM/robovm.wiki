@@ -1,8 +1,10 @@
 ## Current master
 * Gradle: select multiple connected devices by UDID (@dthommes)
 * Add Framework support back, can be built with target type "framework" in robovm.xml (@fwolff)
-* Fix for #140, crashing of void/Runnable blocks that are called from background threads (@fwolff)
+* Fix for [#140](https://github.com/MobiDevelop/robovm/issues/140), crashing of void/Runnable blocks that are called from background threads (@fwolff)
 * Exclude some not allowed entitlement keys in iOS binary (@mattia)
+* Fix for [#115](https://github.com/MobiDevelop/robovm/issues/115), RoboVM is now compatible with Android Studio 2.3 (@dkimitsa)
+* Fix for [#121](https://github.com/MobiDevelop/robovm/issues/121), signatures for blocks are now correctly generated (@dkimitsa) 
 
 ## 2.3.1, May 2017
 * Fixes for XCode 8.3 / iOS 10.3 linking and simulator launching 
