@@ -5,6 +5,7 @@
 * Exclude some not allowed entitlement keys in iOS binary (@mattia)
 * Fix for [#115](https://github.com/MobiDevelop/robovm/issues/115), RoboVM is now compatible with Android Studio 2.3 (@dkimitsa)
 * Fix for [#121](https://github.com/MobiDevelop/robovm/issues/121), signatures for blocks are now correctly generated (@dkimitsa) 
+* Updates for many 10.3 frameworks (@dkimitsa)
 
 ## 2.3.1, May 2017
 * Fixes for XCode 8.3 / iOS 10.3 linking and simulator launching 
