@@ -9,6 +9,7 @@
 * Fix for [#158](https://github.com/MobiDevelop/robovm/issues/158), added AudioBuffer missing constructor (@dkimitsa)
 * Fix for [#161](https://github.com/MobiDevelop/robovm/issues/161), added CGImageDestinationFinalize (@dkimitsa)
 * AudioBufferList updated to pre-allocate required number of buffers (@dkimitsa)
+* Fixed a stack overflow when compiling large projects. (@stickyd)
 
 ## 2.3.1, May 2017
 * Fixes for XCode 8.3 / iOS 10.3 linking and simulator launching 
