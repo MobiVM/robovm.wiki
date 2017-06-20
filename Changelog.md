@@ -11,6 +11,7 @@
 * AudioBufferList updated to pre-allocate required number of buffers (@dkimitsa)
 * Fixed a stack overflow when compiling large projects. (@stickyd)
 * Fixed freezing of IDEA when launching. (@dkimitsa)
+* Updated shipped SSL certificates to Android 7 (@dkimitsa)
 
 ## 2.3.1, May 2017
 * Fixes for XCode 8.3 / iOS 10.3 linking and simulator launching 
