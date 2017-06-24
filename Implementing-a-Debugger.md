@@ -1,9 +1,15 @@
 ## Status and Plans
-@dkimitsa is leading the effort to implement a debugger for RoboVM. He's building it upon the original RoboVM soft-debugger. It should bring back full debugging support to RoboVM. Currently all the work is done in his fork in the debugger branch https://github.com/dkimitsa/robovm/tree/debugger
+@dkimitsa is leading the effort to implement a debugger for RoboVM. He's building it upon the original RoboVM soft-debugger. It should bring back full debugging support to RoboVM. ~~Currently all the work is done in his fork in the debugger branch https://github.com/dkimitsa/robovm/tree/debugger~~ 
+
+**Update:** The branch has been merged into master, a snapshot will be built soon. Eclipse implementation is currently lacking, if you want to help take a look at issue https://github.com/MobiDevelop/robovm/issues/171
 
 ## Pre-Release Download
 Currently there is a pre-release build for IDEA available for download 
 https://goo.gl/LkqBwd
+
+## Changelog 2017-06-24
+* Merged into master
+* Initial work for getting Eclipse debugging support
 
 ## Changelog 2017-05-22
 
