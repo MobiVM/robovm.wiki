@@ -1,4 +1,5 @@
 ## Current master
+* **Debugging support for IDEA** thanks to the great work of @dkimitsa
 * Gradle: select multiple connected devices by UDID (@dthommes)
 * Add Framework support back, can be built with target type "framework" in robovm.xml (@fwolff)
 * Fix for [#140](https://github.com/MobiDevelop/robovm/issues/140), crashing of void/Runnable blocks that are called from background threads (@fwolff)
