@@ -47,7 +47,7 @@ will
  2. Put the IDEA plugin in `plugins/idea/target`
  3. Put the Eclipse plugin in `plugins/eclipse/update-site/target/site`
 
-#Developing with Eclipse 
+# Developing with Eclipse 
 
 Eclipse seems to be the easiest to setup to work on RoboVM. The general idea is to run the Eclipse plugin in a second Eclipse instance directly from your main Eclipse instance. This allows you to debug compiler internals as well as the Eclipse plugin. Here's the setup used so far, based on the [old hacking guide](https://github.com/robovm/robovm-docs/blob/13fc4c5ac5232a812767f28121479ef5c3ad836e/en/advanced-topics/hacking.md).
 
@@ -140,11 +140,13 @@ Bundle-ClassPath: .,
  external:/Users/nex/.m2/repository/org/zeroturnaround/zt-zip/1.7/zt-zip-1.7.jar,
  external:/Users/nex/.m2/repository/org/slf4j/slf4j-api/1.6.6/slf4j-api-1.6.6.jar,
  external:/Users/nex/.m2/repository/net/java/dev/jna/jna/4.1.0/jna-4.1.0.jar,
- external:/Users/nex/.m2/repository//org/robovm/robovm-soot/2.5.0-2/robovm-soot-2.5.0-2.jar,
+ external:/Users/nex/.m2/repository/com/mobidevelop/robovm/robovm-soot/2.5.0-4/robovm-soot-2.5.0-4.jar,
  external:/Users/nex/workspace/robovm/compiler/rt/target/classes,
  external:/Users/nex/workspace/robovm/compiler/libimobiledevice/target/classes,
  external:/Users/nex/workspace/robovm/compiler/llvm/target/classes,
  external:/Users/nex/workspace/robovm/compiler/compiler/target/classes,
+ external:/Users/nex/workspace/robovm/plugins/debugger/target/classes,
+ external:/Users/nex/workspace/robovm/plugins/ibxcode/target/classes,
  external:/Users/nex/workspace/robovm/plugins/templates/templater/target/classes,
  external:/Users/nex/workspace/robovm/plugins/templates/console/target/classes,
  external:/Users/nex/workspace/robovm/plugins/templates/ios-single-view-no-ib//target/classes
