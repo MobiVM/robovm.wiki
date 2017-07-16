@@ -13,7 +13,7 @@ This is a fork of the [last open-source release of RoboVM](https://github.com/ro
     * `compiler/vm` contains the RoboVM native virtual machine. It's mostly written in C with some small parts in C++ and ObjectiveC. When built it downloads a specific revision of the Boehm GC and libatomic_ops.
  * `dist/` packages everything in `compiler/` into two artifacts used by IDE plugins and
    the Gradle plugin
- * `plugins/` contains the Gradle, Eclipse and IDEA plugins, as well as the templates
+ * `plugins/` contains the Gradle, Debugger, Eclipse and IDEA plugins, as well as the templates
 
 Note that the groupId of all artifacts has been changed to `com.mobidevelop.robovm` so
 it doesn't collide with the original `org.robovm` groupId. The version has been changed
