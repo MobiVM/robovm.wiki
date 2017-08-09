@@ -1,4 +1,4 @@
-# LordTylus' Memory Management Tips and Tricks for RoboVM
+# LordTylus' Memory Management Guide for RoboVM
 
 I had problems when doing some Video-Frame capture with the AV-Foundation. In worst case my app just crashed with interesting error messages. Or sometimes it just stopped working but kept running. 
 
