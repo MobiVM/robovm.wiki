@@ -14,4 +14,4 @@
   * [[My app is crashing without a stacktrace, what should I do?]]
   * [[Is XCode interface builder supported?]]
   * [Adding Firebase analytics to a RoboVM App (external Link)](https://www.squins.com/knowledge/adding-firebase-analytics-to-a-robovm-ios-app/)
-  * [[Memory Management]]
+  * [[Memory Management Guide]]
