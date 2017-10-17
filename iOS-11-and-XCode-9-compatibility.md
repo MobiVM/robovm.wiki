@@ -1,0 +1,18 @@
+## Deployment
+RoboVM currently fully supports deploying Apps to iOS 11 devices and simulators.
+
+## Installation
+To get XCode 9 and iOS 11 compatibility install the snapshot release 2.3.3 for Eclipse or IntelliJ:
+
+* [Eclipse plugin update URL](http://robovm.mobidevelop.com/downloads/snapshots/eclipse)
+* [IntelliJ IDEA plugin builds](http://robovm.mobidevelop.com/downloads/snapshots/idea)
+
+## iOS 11 Libraries
+Currently the CocoaTouch Foundation, UIKit, Gamekit and almost all other libraries are updated to the iOS 11 version.
+You can use all not updated frameworks, but the added methods for iOS 11 aren't supported.
+For details consult the [[Changelog]]
+
+## How-To Help
+Update the missing frameworks to iOS 11. This is done by updating the YAML mapping config for the framework, for details please consult the article [[How are bindings to existing native frameworks generated?]] 
+
+_Please note that for installation in Eclipse you need to enter the update site for the specific version, f.ex. http://robovm.mobidevelop.com/downloads/releases/eclipse/2.3.3/site/_
