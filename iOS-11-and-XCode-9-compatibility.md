@@ -8,7 +8,8 @@ To get XCode 9 and iOS 11 compatibility install the snapshot release 2.3.3 for E
 * [IntelliJ IDEA plugin builds](http://robovm.mobidevelop.com/downloads/snapshots/idea)
 
 ## iOS 11 Libraries
-Currently the CocoaTouch Foundation, UIKit, Gamekit and almost all other libraries are updated to the iOS 11 version.
+For an overview of all bindings, take a look at this commit: https://github.com/MobiVM/robovm/commit/307093d4776c544e84b3e6bd014b703c914332dc
+
 You can use all not updated frameworks, but the added methods for iOS 11 aren't supported.
 For details consult the [[Changelog]]
 
