@@ -1,4 +1,4 @@
-## Current master
+## 2.3.2, August 2017
 * **Debugging support for IDEA** thanks to the great work of @dkimitsa
 * Debugging support for Eclipse, see https://github.com/MobiVM/robovm/issues/171 
 * Thread.setPriority() implemented (@stickyd)
