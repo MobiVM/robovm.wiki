@@ -2,7 +2,7 @@
 * [[Changelog]]
 * **What we're currently working on and where you can help**
  * [[RoboPods bindings to 3rd party libraries]]
- * [[iOS 10 and XCode 8 compatibility]]
+ * [[iOS 11 and XCode 9 compatibility]]
  * [[Implementing a Debugger]]
 * F.A.Q.
  * [[Are non libGDX iOS apps supported?]]
