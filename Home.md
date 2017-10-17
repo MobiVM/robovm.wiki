@@ -15,3 +15,4 @@
   * [[Is XCode interface builder supported?]]
   * [Adding Firebase analytics to a RoboVM App (external Link)](https://www.squins.com/knowledge/adding-firebase-analytics-to-a-robovm-ios-app/)
   * [[Memory Management Guide]]
+  * [[Howto Create an Asset Catalog for iOS 11 & XCode 9 AppstoreSubmission?]]
