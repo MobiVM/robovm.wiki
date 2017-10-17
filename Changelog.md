@@ -1,3 +1,7 @@
+## Current master
+* iOS 11 & xCode 9 support (already published in Snapshot) @dkimitsa, @stickyd
+* **Debugging support for eclipse** thanks to the great work of @dkimitsa
+
 ## 2.3.2, August 2017
 * **Debugging support for IDEA** thanks to the great work of @dkimitsa
 * Debugging support for Eclipse, see https://github.com/MobiVM/robovm/issues/171 
