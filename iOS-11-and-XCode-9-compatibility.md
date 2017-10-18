@@ -13,6 +13,9 @@ For an overview of all bindings, take a look at this commit: https://github.com/
 You can use all not updated frameworks, but the added methods for iOS 11 aren't supported.
 For details consult the [[Changelog]]
 
+## Additional Info
+[[Howto Create an Asset Catalog for XCode 9 Appstore Submission?]]
+
 ## How-To Help
 Update the missing frameworks to iOS 11. This is done by updating the YAML mapping config for the framework, for details please consult the article [[How are bindings to existing native frameworks generated?]] 
 
