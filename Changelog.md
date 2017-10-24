@@ -1,5 +1,6 @@
 ## Current master
 * Fixed Xcode eclpse integration @dkimitsa
+* Minor fix in CoreBluetooth bindings @dkimitsa
 
 ## 2.3.3, October 2017
 * **iOS 11 & xCode 9** support (already published in Snapshot) @dkimitsa, @stickyd
