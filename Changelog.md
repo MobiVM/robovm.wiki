@@ -1,5 +1,8 @@
 ## Current master
-* iOS 11 & xCode 9 support (already published in Snapshot) @dkimitsa, @stickyd
+* Fixed Xcode eclpse integration @dkimitsa
+
+## 2.3.3, October 2017
+* **iOS 11 & xCode 9** support (already published in Snapshot) @dkimitsa, @stickyd
 * **Debugging support for eclipse** thanks to the great work of @dkimitsa
 * Make manually installed simulator runtimes availabla @keesvandieren
 
