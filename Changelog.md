@@ -2,6 +2,7 @@
 * Fixed Xcode eclpse integration @dkimitsa
 * Minor fix in CoreBluetooth bindings @dkimitsa
 * Fixed bug in IDN.toAscii() method, updated bundled ICU @dkimitsa
+* XCode Interface Builder fix for ObjectiveC Structs @dkimitsa
 
 ## 2.3.3, October 2017
 * **iOS 11 & xCode 9** support (already published in Snapshot) @dkimitsa, @stickyd
