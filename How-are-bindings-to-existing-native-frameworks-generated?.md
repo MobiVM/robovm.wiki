@@ -13,7 +13,7 @@ Those mappings are automatically generated with our bro-gen fork.
 ## Create bindings manually
 For small to medium sized libraries it maybe feasible to write the bindings manually. For a simple example binding take a look at the bindings to the SVGgh library https://github.com/florianf/robopod-ghs-svg.
 
-The original RoboVM documentation has a nice introduction to the binding mechanism used by RoboVm http://docs.robovm.com/advanced-topics/bro.html
+The original RoboVM documentation has a nice introduction to the binding mechanism used by RoboVm https://github.com/MobiVM/robovm/wiki/The-Bro-Java-to-Native-Bridge
 
 ## Tips & Tricks
 * `CGRect` and `CGSize` method parameters should always be annotated with the `@ByVal` annotation.
