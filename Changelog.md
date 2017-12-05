@@ -1,4 +1,5 @@
 ## Current master
+* Fixed parsing of URLs in OkHttp, see issue https://github.com/MobiVM/robovm/issues/215 @dkimitsa
 * Fixed Xcode eclpse integration @dkimitsa
 * Minor fix in CoreBluetooth bindings @dkimitsa
 * Fixed bug in IDN.toAscii() method, updated bundled ICU @dkimitsa
