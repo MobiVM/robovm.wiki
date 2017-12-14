@@ -1,4 +1,4 @@
-Short answer **YES**. Take a look at [[Implementing a Debugger]] for the current status and more info.
+Short answer **YES**.
 
 ## Known issues
 
