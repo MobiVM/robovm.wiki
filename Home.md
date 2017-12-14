@@ -3,7 +3,6 @@
 * **What we're currently working on and where you can help**
   * [[RoboPods bindings to 3rd party libraries]]
   * [[iOS 11 and XCode 9 compatibility]]
-  * [[Implementing a Debugger]]
 * F.A.Q.
   * [[Are non libGDX iOS apps supported?]]
   * [[Is there a debugger available?]]
