@@ -16,6 +16,6 @@
   * [[Memory Management Guide]]
   * [[Howto Create an Asset Catalog for XCode 9 Appstore Submission?]]
   * [[Generate Admob Bindings with bro gen Tutorial]]
-  * [RoboVM launching and signing issues] (external Link)](https://www.squins.com/knowledge/robovm-launching-and-signing-issues/)
+  * [RoboVM launching and signing issues (external Link)](https://www.squins.com/knowledge/robovm-launching-and-signing-issues/)
 * Original RoboVM documentation
   * [[The Bro Java to Native Bridge]]
