@@ -10,6 +10,7 @@ Create an empty iOS project with Xcode 9, give it whatever name. Then refer to A
 <img width="323" alt="2017-09-24 9 22 15" src="https://user-images.githubusercontent.com/3023607/30782981-78de5f64-a16e-11e7-9d69-93ae06934547.png">
 
 2. Double click to open it. Xcode creates a default asset catalog named "AppIcon". Select "AppIcon", then add all icon size of your app.
+To generate the icons required you can use one of the many icon Generator available online. e.g.:https://makeappicon.com
 
 <img width="912" alt="2017-09-24 9 23 47" src="https://user-images.githubusercontent.com/3023607/30782996-ed5e7cca-a16e-11e7-9d20-be55fd16e42a.png">
 
