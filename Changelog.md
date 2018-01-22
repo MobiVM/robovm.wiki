@@ -6,6 +6,7 @@
 * XCode Interface Builder fix for ObjectiveC Structs @dkimitsa
 * Better Framework support @dkimitsa
 * Debugger Bugfixes @dkimitsa
+* Extensions suppport for iOS @dkimitsa
 
 
 ## 2.3.3, October 2017
