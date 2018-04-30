@@ -9,6 +9,7 @@
 * Extensions suppport for iOS @dkimitsa
 * Fix run button in IDEA @dkimitsa
 * Sign embedded frameworks for simulator @dkimitsa
+* Clear MobiVM cache on new snapshot @dkimitsa
 
 
 ## 2.3.3, October 2017
