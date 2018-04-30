@@ -7,6 +7,8 @@
 * Better Framework support @dkimitsa
 * Debugger Bugfixes @dkimitsa
 * Extensions suppport for iOS @dkimitsa
+* Fix run button in IDEA @dkimitsa
+* Sign embedded frameworks for simulator @dkimitsa
 
 
 ## 2.3.3, October 2017
