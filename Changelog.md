@@ -10,6 +10,8 @@
 * Fix run button in IDEA @dkimitsa
 * Sign embedded frameworks for simulator @dkimitsa
 * Clear MobiVM cache on new snapshot @dkimitsa
+* Gradle Updates, launch debugger from Gradle plugin @dkimitsa
+* Signing fix for App-Extensions @dkimitsa
 
 
 ## 2.3.3, October 2017
