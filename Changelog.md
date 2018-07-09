@@ -20,7 +20,7 @@
     - Debugger: fixed debugger crash when resolving stack variables on arm64 ([#239](https://github.com/MobiVM/robovm/issues/239), [PR240](https://github.com/MobiVM/robovm/pull/240))
     - RoboVM doesn't copie all swift libraries ([#244](https://github.com/MobiVM/robovm/issues/244), [PR245](https://github.com/MobiVM/robovm/pull/245))
     - InterfaceBuilderClassesPlugin complains on missing classes in xib but they are not ([#246](https://github.com/MobiVM/robovm/issues/246), [PR247](https://github.com/MobiVM/robovm/pull/247))
-    - [Debugger hangs when evaluating native objects that has no corresponding Java class loaded]({{ site.baseurl }}{% post_url 2018-01-19-debugger-runtime-class-resolution-fix %}) ([PR256](https://github.com/MobiVM/robovm/pull/256))
+    - Debugger hangs when evaluating native objects that has no corresponding Java class loaded ([PR256](https://github.com/MobiVM/robovm/pull/256))
     - Debugger - broken step over and crashed when using lambda ([PR257](https://github.com/MobiVM/robovm/pull/257))
     - RoboVM + IDEA: wrong simulator version is launched than selected in run configuration ([#262](https://github.com/MobiVM/robovm/issues/262), [PR263](https://github.com/MobiVM/robovm/pull/263))
     - Added flush as Unhandled exception will not be directed to NSLog otherwise ([PR267](https://github.com/MobiVM/robovm/pull/267))
