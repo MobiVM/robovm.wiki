@@ -1,17 +1,37 @@
 ## Current master
-* Fixed parsing of URLs in OkHttp, see issue https://github.com/MobiVM/robovm/issues/215 @dkimitsa
-* Fixed Xcode eclpse integration @dkimitsa
-* Minor fix in CoreBluetooth bindings @dkimitsa
-* Fixed bug in IDN.toAscii() method, updated bundled ICU @dkimitsa
-* XCode Interface Builder fix for ObjectiveC Structs @dkimitsa
-* Better Framework support @dkimitsa
-* Debugger Bugfixes @dkimitsa
-* Extensions suppport for iOS @dkimitsa
-* Fix run button in IDEA @dkimitsa
-* Sign embedded frameworks for simulator @dkimitsa
-* Clear MobiVM cache on new snapshot @dkimitsa
-* Gradle Updates, launch debugger from Gradle plugin @dkimitsa
-* Signing fix for App-Extensions @dkimitsa
+* Fixed IDEA plugin classpaths for alternative JVM languages, (@clydebarrow)
+
+## 2.3.4, June 2018, detailed infos on [@dkimitsa's blog](https://dkimitsa.github.io/2018/06/21/robovm-2-3-4-released-whats-new/)
+
+* Features
+    - Added support for 'App Extensions': still can't create one with RoboVM but allows to use existing one ([PR255](https://github.com/MobiVM/robovm/pull/255))
+    - Framework target was improved that allows writing framework out of box without need of native coding ([PR253](https://github.com/MobiVM/robovm/pull/253))
+    - regenerated embedded icu51.dat to fix crashes on several locales ([PR227](https://github.com/MobiVM/robovm/pull/227))
+    - Enabling Maven debug options ([#254](https://github.com/MobiVM/robovm/issues/254), [PR258](https://github.com/MobiVM/robovm/pull/258))
+    - iOS 11.3 ([PR280](https://github.com/MobiVM/robovm/pull/280)) and iOS 11.4 ([PR299](https://github.com/MobiVM/robovm/pull/299)) bindings
+    - Resurrect junit support ([PR281](https://github.com/MobiVM/robovm/pull/281))
+    - Gradle plugin maintainance: support for debugger, dependency to build, clean cache etc ([PR292](https://github.com/MobiVM/robovm/pull/292))
+
+* Bugfixes
+    - CBAdvertisementData cannot be instantiated ([#224](https://github.com/MobiVM/robovm/issues/224))
+    - RoboVM doesn't strips all simulator archs from dynamic framework which causes ITMS-90087 during submission ([#228](https://github.com/MobiVM/robovm/issues/228), [PR229](https://github.com/MobiVM/robovm/pull/229))
+    - IB integrator generates wrong class name for empty @CustomClass, doesn't support structs in IBInspectable ([#230](https://github.com/MobiVM/robovm/issues/230), [PR231](https://github.com/MobiVM/robovm/pull/231))
+    - Debugger: fixed debugger crash when resolving stack variables on arm64 ([#239](https://github.com/MobiVM/robovm/issues/239), [PR240](https://github.com/MobiVM/robovm/pull/240))
+    - RoboVM doesn't copie all swift libraries ([#244](https://github.com/MobiVM/robovm/issues/244), [PR245](https://github.com/MobiVM/robovm/pull/245))
+    - InterfaceBuilderClassesPlugin complains on missing classes in xib but they are not ([#246](https://github.com/MobiVM/robovm/issues/246), [PR247](https://github.com/MobiVM/robovm/pull/247))
+    - [Debugger hangs when evaluating native objects that has no corresponding Java class loaded]({{ site.baseurl }}{% post_url 2018-01-19-debugger-runtime-class-resolution-fix %}) ([PR256](https://github.com/MobiVM/robovm/pull/256))
+    - Debugger - broken step over and crashed when using lambda ([PR257](https://github.com/MobiVM/robovm/pull/257))
+    - RoboVM + IDEA: wrong simulator version is launched than selected in run configuration ([#262](https://github.com/MobiVM/robovm/issues/262), [PR263](https://github.com/MobiVM/robovm/pull/263))
+    - Added flush as Unhandled exception will not be directed to NSLog otherwise ([PR267](https://github.com/MobiVM/robovm/pull/267))
+    - Gradle: Unable to start 12.5 inch iPad simulator ([#233](https://github.com/MobiVM/robovm/issues/233), [PR273](https://github.com/MobiVM/robovm/pull/273))
+    - dSYM generation heavily delayed on XCode 9.3 ([#279](https://github.com/MobiVM/robovm/issues/279), [PR282](https://github.com/MobiVM/robovm/pull/282))
+    - IDEA: Install failure disables run button ([#285](https://github.com/MobiVM/robovm/issues/285), [PR289](https://github.com/MobiVM/robovm/pull/289))
+    - Signing app ext and frameworks for Simulator: Apps won't run on simulator if embedded frameworks are present ([#286] (https://github.com/MobiVM/robovm/issues/286), [PR289](https://github.com/MobiVM/robovm/pull/289))
+    - Fixed code sign auto signature/provisioning profile pickup ([PR293](https://github.com/MobiVM/robovm/pull/293))
+    - RoboVM compiler crashes with Kotlin modules when compiling for debug ([#295](https://github.com/MobiVM/robovm/issues/295), [PR296](https://github.com/MobiVM/robovm/pull/296))
+    - fixed issue when breakpoints were not working in kotlin ([PR297](https://github.com/MobiVM/robovm/pull/297))
+    - Fix for "WARNING ITMS-90725: "SDK Version Issue" ([#302](https://github.com/MobiVM/robovm/issues/302), [PR301](https://github.com/MobiVM/robovm/pull/301))
+    - TLSv1.2 handshake fixed ([#306](https://github.com/MobiVM/robovm/issues/306), [PR308](https://github.com/MobiVM/robovm/pull/308))
 
 
 ## 2.3.3, October 2017
