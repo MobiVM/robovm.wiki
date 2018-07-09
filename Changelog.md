@@ -1,5 +1,6 @@
 ## Current master
 * Fixed IDEA plugin classpaths for alternative JVM languages, (@clydebarrow)
+* Fixed eclipse debugging by downgrading JDWP Version to 1.5 (@dkimitsa)
 
 ## 2.3.4, June 2018, detailed infos on [@dkimitsa's blog](https://dkimitsa.github.io/2018/06/21/robovm-2-3-4-released-whats-new/)
 
