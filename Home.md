@@ -17,6 +17,6 @@
   * [[Howto Create an Asset Catalog for XCode 9 Appstore Submission?]]
   * [[Generate Admob Bindings with bro gen Tutorial]]
   * [RoboVM launching and signing issues (external Link)](https://www.squins.com/knowledge/robovm-launching-and-signing-issues/)
-  * [Framewok support (external Link)](https://dkimitsa.github.io/2018/01/16/tutorial-writing-framework-improved/)
+  * [Framework support (external Link)](https://dkimitsa.github.io/2018/01/16/tutorial-writing-framework-improved/)
 * Original RoboVM documentation
   * [[The Bro Java to Native Bridge]]
