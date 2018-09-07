@@ -1,8 +1,11 @@
 ## Current master
+* IBAction additional argument type ([PR323](https://github.com/MobiVM/robovm/pull/323))
+
+## 2.3.5, September 2018
 * Fixed IDEA plugin classpaths for alternative JVM languages, (@clydebarrow) ([PR316](https://github.com/MobiVM/robovm/pull/316))
 * Fixed eclipse debugging by downgrading JDWP Version to 1.5 (@dkimitsa) ([PR309](https://github.com/MobiVM/robovm/pull/309))
 * Fixed auto-identity pick-up (auto for identity, auto for profile) (@dkimitsa) ([PR310](https://github.com/MobiVM/robovm/pull/310))
-* (In testing): Fixed GC thread handling for iOS 12 [#317](https://github.com/MobiVM/robovm/issues/317) (@dkimitsa)
+* Fixed GC thread handling for iOS 12 [#317](https://github.com/MobiVM/robovm/issues/317) (@dkimitsa)
 
 ## 2.3.4, June 2018, detailed infos on [@dkimitsa's blog](https://dkimitsa.github.io/2018/06/21/robovm-2-3-4-released-whats-new/)
 
