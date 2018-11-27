@@ -1,5 +1,6 @@
 ## Current master
 * IBAction additional argument type ([PR323](https://github.com/MobiVM/robovm/pull/323))
+* iOS 12 and 12.1 bindings (@dkimitsa) ([PR335](https://github.com/MobiVM/robovm/pull/335))
 
 ## 2.3.5, September 2018
 * Fixed IDEA plugin classpaths for alternative JVM languages, (@clydebarrow) ([PR316](https://github.com/MobiVM/robovm/pull/316))
