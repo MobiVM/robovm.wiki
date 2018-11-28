@@ -1,7 +1,7 @@
 ## Current master
 * IBAction additional argument type ([PR323](https://github.com/MobiVM/robovm/pull/323))
 * iOS 12 and 12.1 bindings (@dkimitsa) ([PR335](https://github.com/MobiVM/robovm/pull/335))
-* Optional smartSkipRebuild option for faster compilation (@dthommes) ([PR334](https://github.com/MobiVM/robovm/pull/334)):  For our extensive application with about 7000 classes, restarting the app without changes can now be done in 14 instead of 39 seconds.
+* Optional smartSkipRebuild option for faster compilation (@dthommes) ([PR334](https://github.com/MobiVM/robovm/pull/334)):  For an extensive application with about 7000 classes, restarting the app without changes can now be done in 14 instead of 39 seconds.
 
 ## 2.3.5, September 2018
 * Fixed IDEA plugin classpaths for alternative JVM languages, (@clydebarrow) ([PR316](https://github.com/MobiVM/robovm/pull/316))
@@ -52,7 +52,7 @@
 * Debugging support for Eclipse, see https://github.com/MobiVM/robovm/issues/171 
 * Thread.setPriority() implemented (@stickyd)
 * Updated Gradle plugin for compatibility with Gradle 4.0
-* Gradle: select multiple connected devices by UDID (@dthommes)
+* Gradle: select multiple connected devices by UDID (@dthommes) For our extensive application with about 7000 classes, restarting the app without changes can now be done in 14 instead of 39 seconds.
 * Add Framework support back, can be built with target type "framework" in robovm.xml (@fwolff)
 * Fix for [#140](https://github.com/MobiDevelop/robovm/issues/140), crashing of void/Runnable blocks that are called from background threads (@fwolff)
 * Exclude some not allowed entitlement keys in iOS binary (@mattia)
