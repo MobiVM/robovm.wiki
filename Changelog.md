@@ -1,6 +1,7 @@
 ## Current master
 * IBAction additional argument type ([PR323](https://github.com/MobiVM/robovm/pull/323))
 * iOS 12 and 12.1 bindings (@dkimitsa) ([PR335](https://github.com/MobiVM/robovm/pull/335))
+* Optional smartSkipRebuild option for faster compilation (@dthommes) ([PR334](https://github.com/MobiVM/robovm/pull/334)):  For our extensive application with about 7000 classes, restarting the app without changes can now be done in 14 instead of 39 seconds.
 
 ## 2.3.5, September 2018
 * Fixed IDEA plugin classpaths for alternative JVM languages, (@clydebarrow) ([PR316](https://github.com/MobiVM/robovm/pull/316))
