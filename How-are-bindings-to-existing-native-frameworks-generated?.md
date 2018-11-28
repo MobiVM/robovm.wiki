@@ -7,8 +7,10 @@ bro-gen is a Ruby script that generates RoboVM bindings semi-automatically. You 
 For some examples of YAML mapping files take a look at the config files for the iOS Cocoatouch or UIKit bindings in this repository https://github.com/MobiVM/robovm/tree/master/compiler/cocoatouch/src/main/bro-gen
 Those mappings are automatically generated with our bro-gen fork. 
 
-## Admob tutorial
+## Tutorials
 [[Generate Admob Bindings with bro gen Tutorial]]
+
+[Another bro gen Tutorial](https://dkimitsa.github.io/2018/11/27/another-bro-gen-tutorial/)
 
 ## Create bindings manually
 For small to medium sized libraries it maybe feasible to write the bindings manually. For a simple example binding take a look at the bindings to the SVGgh library https://github.com/florianf/robopod-ghs-svg.
