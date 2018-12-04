@@ -42,5 +42,13 @@ Then comment out all the icon info in "**CFBundleIcons**", you will not use this
 <img width="523" alt="2017-09-24 9 36 43" src="https://user-images.githubusercontent.com/3023607/30783124-7c5c8678-a170-11e7-9518-e57ccd299195.png">
 
 
+First time I tried to upload the app I got the following error message:
+ERROR ITMS-90022: "Missing required icon file. The bundle does not contain an app icon for iPhone / iPod Touch of exactly '57x57' pixels, in .png format for iOS versions < 7.0."
+
+That´s because the icon generator I was using did not create icons for older devices.
+If you are ok with excluding older devices, add the following Entry to your info.plist in your iOS folder.
+`<key>MinimumOSVersion</key>`
+`<string>7.0</string>`
+
 All done!
 Use gradle to build your app like before. New IPA file will bundled with AppIcon.
