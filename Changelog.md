@@ -4,7 +4,7 @@
 * Optional smartSkipRebuild option for faster compilation (@dthommes) ([PR334](https://github.com/MobiVM/robovm/pull/334)):  For an extensive application with about 7000 classes, restarting the app without changes can now be done in 14 instead of 39 seconds.
 * Fix AR bindings by introducing Vector Structs (@dkimitsa) ([PR339](https://github.com/MobiVM/robovm/pull/339)). Details in a [blogpost by dkimitsa](https://dkimitsa.github.io/2018/12/11/vector-data-types/)
 * Fix IPA submission for XCode 10.1, strip not used archs (@dkimitsa) ([PR340](https://github.com/MobiVM/robovm/pull/340))
-
+* Fix IPA submission when including static libraries that require Swift (@dkimitsa) ([PR346](https://github.com/MobiVM/robovm/pull/346))
 ## 2.3.5, September 2018
 * Fixed IDEA plugin classpaths for alternative JVM languages, (@clydebarrow) ([PR316](https://github.com/MobiVM/robovm/pull/316))
 * Fixed eclipse debugging by downgrading JDWP Version to 1.5 (@dkimitsa) ([PR309](https://github.com/MobiVM/robovm/pull/309))
