@@ -5,17 +5,17 @@
 * Fix AR bindings by introducing Vector Structs (@dkimitsa) ([PR339](https://github.com/MobiVM/robovm/pull/339)). Details in a [blogpost by dkimitsa](https://dkimitsa.github.io/2018/12/11/vector-data-types/)
 * Fix IPA submission for XCode 10.1, strip not used archs (@dkimitsa) ([PR340](https://github.com/MobiVM/robovm/pull/340))
 * Fix IPA submission when including static libraries that require Swift (@dkimitsa) ([PR346](https://github.com/MobiVM/robovm/pull/346))
-## 2.3.5, September 2018
-* Fixed IDEA plugin classpaths for alternative JVM languages, (@clydebarrow) ([PR316](https://github.com/MobiVM/robovm/pull/316))
-* Fixed eclipse debugging by downgrading JDWP Version to 1.5 (@dkimitsa) ([PR309](https://github.com/MobiVM/robovm/pull/309))
-* Fixed auto-identity pick-up (auto for identity, auto for profile) (@dkimitsa) ([PR310](https://github.com/MobiVM/robovm/pull/310))
-* Fixed GC thread handling for iOS 12 [#317](https://github.com/MobiVM/robovm/issues/317) (@dkimitsa)
 * Fixed Signal handling for crash frameworks [#352](https://github.com/MobiVM/robovm/issues/352) (@dkimitsa)
 * Fixed simulator list for XCode 10.2 [#365](https://github.com/MobiVM/robovm/issues/365) (@dkimitsa)
 * Fixed interface builder localization issues [#354](https://github.com/MobiVM/robovm/issues/354) (@dkimitsa)
 * Fixed exception when provisioning profile contains corrupted file [#360](https://github.com/MobiVM/robovm/pull/360) (@dkimitsa)
 * Fixed crash when closing sockets [#364](https://github.com/MobiVM/robovm/issues/364) (@dkimitsa)
-* Fixed crash when closing sockets [#364](https://github.com/MobiVM/robovm/issues/364) (@dkimitsa)
+
+## 2.3.5, September 2018
+* Fixed IDEA plugin classpaths for alternative JVM languages, (@clydebarrow) ([PR316](https://github.com/MobiVM/robovm/pull/316))
+* Fixed eclipse debugging by downgrading JDWP Version to 1.5 (@dkimitsa) ([PR309](https://github.com/MobiVM/robovm/pull/309))
+* Fixed auto-identity pick-up (auto for identity, auto for profile) (@dkimitsa) ([PR310](https://github.com/MobiVM/robovm/pull/310))
+* Fixed GC thread handling for iOS 12 [#317](https://github.com/MobiVM/robovm/issues/317) (@dkimitsa)
 
 ## 2.3.4, June 2018, detailed infos on [@dkimitsa's blog](https://dkimitsa.github.io/2018/06/21/robovm-2-3-4-released-whats-new/)
 
