@@ -11,6 +11,11 @@
 * Fixed auto-identity pick-up (auto for identity, auto for profile) (@dkimitsa) ([PR310](https://github.com/MobiVM/robovm/pull/310))
 * Fixed GC thread handling for iOS 12 [#317](https://github.com/MobiVM/robovm/issues/317) (@dkimitsa)
 * Fixed Signal handling for crash frameworks [#352](https://github.com/MobiVM/robovm/issues/352) (@dkimitsa)
+* Fixed simulator list for XCode 10.2 [#365](https://github.com/MobiVM/robovm/issues/365) (@dkimitsa)
+* Fixed interface builder localization issues [#354](https://github.com/MobiVM/robovm/issues/354) (@dkimitsa)
+* Fixed exception when provisioning profile contains corrupted file [#360](https://github.com/MobiVM/robovm/pull/360) (@dkimitsa)
+* Fixed crash when closing sockets [#364](https://github.com/MobiVM/robovm/issues/364) (@dkimitsa)
+* Fixed crash when closing sockets [#364](https://github.com/MobiVM/robovm/issues/364) (@dkimitsa)
 
 ## 2.3.4, June 2018, detailed infos on [@dkimitsa's blog](https://dkimitsa.github.io/2018/06/21/robovm-2-3-4-released-whats-new/)
 
