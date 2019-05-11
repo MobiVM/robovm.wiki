@@ -10,6 +10,7 @@
 * Fixed interface builder localization issues [#354](https://github.com/MobiVM/robovm/issues/354) (@dkimitsa)
 * Fixed exception when provisioning profile contains corrupted file [#360](https://github.com/MobiVM/robovm/pull/360) (@dkimitsa)
 * Fixed crash when closing sockets [#364](https://github.com/MobiVM/robovm/issues/364) (@dkimitsa)
+* Fixed wrong marshaller [#373](https://github.com/MobiVM/robovm/issues/373)
 
 ## 2.3.5, September 2018
 * Fixed IDEA plugin classpaths for alternative JVM languages, (@clydebarrow) ([PR316](https://github.com/MobiVM/robovm/pull/316))
