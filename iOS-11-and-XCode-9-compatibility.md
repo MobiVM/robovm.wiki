@@ -1,8 +1,8 @@
 ## Deployment
-RoboVM currently fully supports deploying Apps to iOS 11 devices and simulators.
+RoboVM currently fully supports deploying Apps to iOS 12, iOS 13 devices and simulators.
 
 ## Installation
-To get XCode 9 and iOS 11 compatibility install the snapshot release 2.3.3 for Eclipse or IntelliJ:
+To get latest XCode version iOS version compatibility install the latest snapshot release for Eclipse or IntelliJ:
 
 * [Eclipse plugin update URL](http://robovm.mobidevelop.com/downloads/snapshots/eclipse)
 * [IntelliJ IDEA plugin builds](http://robovm.mobidevelop.com/downloads/snapshots/idea)
