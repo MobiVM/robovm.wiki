@@ -1,4 +1,45 @@
-## Current master
+## Current master (2.3.10)
+* build system updated to work on recent JDK versions (was working only on JDK8)
+* iOS13.5 bindings
+* compiler: generic class arguments and @Block parameters [pr419](https://github.com/MobiVM/robovm/pull/419)
+* compiler: support for non-static @Bridge method in enums classes [pr420](https://github.com/MobiVM/robovm/pull/420)
+* compiler: support for @Block member in structs [pr421](https://github.com/MobiVM/robovm/pull/421)
+* fixed: compilation failed on @Bridge annotate covariant return synthetic method [pr422](https://github.com/MobiVM/robovm/pull/422)
+* Support for Struct.offsetOf in structs [pr431](https://github.com/MobiVM/robovm/pull/431)
+* workaround for missing objc classes(ObjCClassNotFoundException) [pr442](https://github.com/MobiVM/robovm/pull/442)
+* added: experimental and formal bitcode support, [pr443](https://github.com/MobiVM/robovm/pull/442)
+* fixed: `error code -34018` when using Security API on simulator: [pr447](https://github.com/MobiVM/robovm/pull/447)
+* idea: fixed: annoying Android gradle faced [#242](https://github.com/MobiVM/robovm/issues/242)
+* idea: migrated to gradle build system
+* idea: "no Xcode dialog" is not blocking anymore [pr434](https://github.com/MobiVM/robovm/pull/434)
+* idea: disabled `generate separate IDEA module per source set` [pr449](https://github.com/MobiVM/robovm/pull/449)
+* debugger: various crash fixes (more stable now)
+* added: workaround to support static libraries that use swift [pr474](https://github.com/MobiVM/robovm/pull/474)
+* added: frameworkPath/extensionPath can be qualified (temporal support for xcframeworks) [pr484](https://github.com/MobiVM/robovm/pull/483)
+* fixed: OOM on class with huge number of fields [pr485](https://github.com/MobiVM/robovm/pull/485)
+* new icons for Idea plugin !
+## 2.3.9, March 2019
+* fixed: missing iOS 13.3 simulators/reworked enumeration [PR436](https://github.com/MobiVM/robovm/pull/436)
+* Fixes min OS version checks and removes hardcoded values [PR463](https://github.com/MobiVM/robovm/pull/463)
+
+## 2.3.8, November 2019
+* fixed: [#408](https://github.com/MobiVM/robovm/issues/408) Cannot compile AUMIDIEvent;
+* fixed: [#414](https://github.com/MobiVM/robovm/issues/414) Deployment to ios13 device, updated libimobiledevice lib's bindings;
+* fixed: swiched to `simctl` to support Xcode11 simulator [PR#410](https://github.com/MobiVM/robovm/pull/410);
+* improvement: kotlin improvements: debugger and compilation [PR#349](https://github.com/MobiVM/robovm/pull/349)
+* fixed: [#387](https://github.com/MobiVM/robovm/issues/387) CGBitmapContext.create fails on real device for big sizes;
+* added: support for packed structures [PR#378](https://github.com/MobiVM/robovm/pull/378);
+* fixed: Broken enum marshallers cleanup [PR#377](https://github.com/MobiVM/robovm/pull/377);
+* fixed: Debugger crashed when native thread exited while paused on breakpoint [PR#384](https://github.com/MobiVM/robovm/pull/384);
+
+## 2.3.7, June 2019
+* fixed parsing of broken provisioning profile (not crashing plugin now)
+* fixed [Application crashes with signal 31 when closing sockets #364](https://github.com/MobiVM/robovm/issues/364)
+* arm64 is default arch for gradle plugin 
+* iOS 12.2 bindings 
+* fixed invalid marshallers on ValueEnums in CocoaTouch bindings[issue 374](https://github.com/MobiVM/robovm/issues/374), [PR375](https://github.com/MobiVM/robovm/pull/375)
+
+## 2.3.6, March 2019
 * IBAction additional argument type ([PR323](https://github.com/MobiVM/robovm/pull/323))
 * iOS 12 and 12.1 bindings (@dkimitsa) ([PR335](https://github.com/MobiVM/robovm/pull/335))
 * Optional smartSkipRebuild option for faster compilation (@dthommes) ([PR334](https://github.com/MobiVM/robovm/pull/334)):  For an extensive application with about 7000 classes, restarting the app without changes can now be done in 14 instead of 39 seconds.
