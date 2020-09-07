@@ -1,6 +1,10 @@
-## Current master (2.3.10)
+## Current master (2.3.11)
+* (work in progress)
+
+## 2.3.10, September 2020
+* support for iOS14 devices
 * build system updated to work on recent JDK versions (was working only on JDK8)
-* iOS13.5 bindings
+* iOS13.6 bindings
 * compiler: generic class arguments and @Block parameters [pr419](https://github.com/MobiVM/robovm/pull/419)
 * compiler: support for non-static @Bridge method in enums classes [pr420](https://github.com/MobiVM/robovm/pull/420)
 * compiler: support for @Block member in structs [pr421](https://github.com/MobiVM/robovm/pull/421)
@@ -18,7 +22,8 @@
 * added: frameworkPath/extensionPath can be qualified (temporal support for xcframeworks) [pr484](https://github.com/MobiVM/robovm/pull/483)
 * fixed: OOM on class with huge number of fields [pr485](https://github.com/MobiVM/robovm/pull/485)
 * new icons for Idea plugin !
-## 2.3.9, March 2019
+
+## 2.3.9, March 2020
 * fixed: missing iOS 13.3 simulators/reworked enumeration [PR436](https://github.com/MobiVM/robovm/pull/436)
 * Fixes min OS version checks and removes hardcoded values [PR463](https://github.com/MobiVM/robovm/pull/463)
 
