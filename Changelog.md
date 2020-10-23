@@ -1,5 +1,10 @@
-## Current master (2.3.11)
-* (work in progress)
+## Current master (2.3.12)  -- work in progress
+* iOS14 bindings [PR515](https://github.com/MobiVM/robovm/pull/515)
+* support for entitlements for Simulator target [PR535](https://github.com/MobiVM/robovm/pull/535) 
+
+## 2.3.11, October 2020
+* fixed: ios14 device session hang (restart didn't work) [PR520](https://github.com/MobiVM/robovm/pull/520)   
+* fixed: debugger session hang if class was loaded during stepping [PR521](https://github.com/MobiVM/robovm/pull/521)  
 
 ## 2.3.10, September 2020
 * support for iOS14 devices
