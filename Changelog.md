@@ -1,4 +1,9 @@
 ## Current master (2.3.12)  -- work in progress
+* iOS14.2 bindings [PR540](https://github.com/MobiVM/robovm/pull/540)
+* Fixed: keep a bit of debug info to have better crash logs(native stack traces) [PR524](https://github.com/MobiVM/robovm/pull/524)
+* Fixed: RamDiskTools - various fixes to make them usable [PR525](https://github.com/MobiVM/robovm/pull/525)
+* Fixed: console target failed to run under debugger [PR526](https://github.com/MobiVM/robovm/pull/526)
+* fixed: support for multiple xcassets [PR528](https://github.com/MobiVM/robovm/pull/528)
 * iOS14 bindings [PR515](https://github.com/MobiVM/robovm/pull/515)
 * support for entitlements for Simulator target [PR535](https://github.com/MobiVM/robovm/pull/535) 
 
