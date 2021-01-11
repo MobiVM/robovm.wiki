@@ -1,4 +1,6 @@
-## Current master (2.3.12)  -- work in progress
+## Current master (2.3.13)  -- work in progress
+
+## 2.3.12, December 2020
 * iOS14.2 bindings [PR540](https://github.com/MobiVM/robovm/pull/540)
 * Fixed: keep a bit of debug info to have better crash logs(native stack traces) [PR524](https://github.com/MobiVM/robovm/pull/524)
 * Fixed: RamDiskTools - various fixes to make them usable [PR525](https://github.com/MobiVM/robovm/pull/525)
