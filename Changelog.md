@@ -1,4 +1,19 @@
-## Current master (2.3.13)  -- work in progress
+## Current master (2.3.14)  -- work in progress
+* iOS 14.5 bindings [PR575](https://github.com/MobiVM/robovm/pull/575)
+
+## 2.3.13, May 2021
+* fixed: NumberFormatException when compiling 1.4/1.5 kotlin code for Debugger [PR581](https://github.com/MobiVM/robovm/pull/581)
+* changed: the way how dynamic libraries appears at linker command line [PR580](https://github.com/MobiVM/robovm/pull/580)
+* fixed #561: reverted binding of structs with flexible array members [PR565](https://github.com/MobiVM/robovm/pull/565)
+* fixed: GlobalValueEnumeration crash #567 [PR571](https://github.com/MobiVM/robovm/pull/571)
+* reworked way swift dependencies are picked up [PR552](https://github.com/MobiVM/robovm/pull/552)
+* Idea plugin maintenance: support for 2021.1 EAP [PR570](https://github.com/MobiVM/robovm/pull/570) 
+* fix for #557. merged several CryptoLib/OpenSSL fixes [PR564](https://github.com/MobiVM/robovm/pull/564)  
+* fix for: ClassCastException - passing java Interface implementation as ObjC protocol [PR563](https://github.com/MobiVM/robovm/pull/563)  
+* hot fix for CompilerException while compiling UIKey.keyCode [PR553](https://github.com/MobiVM/robovm/pull/553)  
+* CocoaTouch 14.3 and fixes [PR551](https://github.com/MobiVM/robovm/pull/551)
+* fixed: @ByVal is not working for GlobalValues/Struct getters [PR550](https://github.com/MobiVM/robovm/pull/550)
+* fixed #542: Dagger with Kotlin, IDE IPA Creation Problem [PR549](https://github.com/MobiVM/robovm/pull/549) 
 
 ## 2.3.12, December 2020
 * iOS14.2 bindings [PR540](https://github.com/MobiVM/robovm/pull/540)
