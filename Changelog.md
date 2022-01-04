@@ -1,5 +1,18 @@
-## Current master (2.3.14)  -- work in progress
+## Current master (2.3.16)  -- work in progress
+
+## 2.3.15, Jan 2022
+* Native M1 support [PR586](https://github.com/MobiVM/robovm/pull/586)
+* Java 9 String concatenation (thx CoderBaron) [PR558](https://github.com/MobiVM/robovm/pull/558)
+* More Gradle7 related fixes [PR598](https://github.com/MobiVM/robovm/pull/598)
+* Aggresive TreeShaker fixes [PR589](https://github.com/MobiVM/robovm/pull/589)
+* <lib> parameter is qualified similar to Framework path (XCFramework related) [PR614](https://github.com/MobiVM/robovm/pull/614)
+* debugger related fixes [PR603](https://github.com/MobiVM/robovm/pull/603)
+* other fixes and improvements: [#607](https://github.com/MobiVM/robovm/pull/607), [#606](https://github.com/MobiVM/robovm/pull/606), [#547](https://github.com/MobiVM/robovm/pull/547), [#588](https://github.com/MobiVM/robovm/pull/588), [#596](https://github.com/MobiVM/robovm/pull/596), [#599](https://github.com/MobiVM/robovm/pull/599)
+
+## 2.3.14, May 2021
 * iOS 14.5 bindings [PR575](https://github.com/MobiVM/robovm/pull/575)
+* Gradle7 compatibility [PR590](https://github.com/MobiVM/robovm/pull/590)
+* other minor and compatibility fixes
 
 ## 2.3.13, May 2021
 * fixed: NumberFormatException when compiling 1.4/1.5 kotlin code for Debugger [PR581](https://github.com/MobiVM/robovm/pull/581)
