@@ -1,4 +1,10 @@
 ## Current master (2.3.16)  -- work in progress
+* Fixed: 'duplicate symbol xxx.spfpoffset' in debug build when using GoogleMobileAds pod [PR626](https://github.com/MobiVM/robovm/pull/626)
+* Framework target: can produce XCFramework, can produce m1 simulator slice [PR624](https://github.com/MobiVM/robovm/pull/623)
+* Fixed: missing bitcode in VM libs (introduced by m1 support changes) [PR624](https://github.com/MobiVM/robovm/pull/624)
+* Fixed [#621](https://github.com/MobiVM/robovm/issues/621) -- hang of SKStoreReviewController.requestReview  by [PR615](https://github.com/MobiVM/robovm/pull/622). **WARNING**: window is to be retained in user code now !!!
+* ByteBuffer J9 API desugaring [PR615](https://github.com/MobiVM/robovm/pull/615)
+* ios15 binding [PR613](https://github.com/MobiVM/robovm/pull/613)
 
 ## 2.3.15, Jan 2022
 * Native M1 support [PR586](https://github.com/MobiVM/robovm/pull/586)
