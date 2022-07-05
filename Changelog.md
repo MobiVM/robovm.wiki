@@ -1,4 +1,16 @@
 ## Current master (2.3.17)  -- work in progress
+
+## 2.3.17, July 2022
+* Fixed: swiftSupport was picking iphoneos for m1 arm simulator and failed to link [PR 661](https://github.com/MobiVM/robovm/pull/661)
+* Fixed: crashing sideloaded app on m1 (fix for #659) [PR 660](https://github.com/MobiVM/robovm/pull/660)
+* fixed: IDEA missing OK button in directory picker [PR 663](https://github.com/MobiVM/robovm/pull/663)
+* Memory usage optimization [PR 650](https://github.com/MobiVM/robovm/pull/650) [PR 651](https://github.com/MobiVM/robovm/pull/651)
+* Fix for ld: unaligned pointer(s) for architecture arm64 [PR 639](https://github.com/MobiVM/robovm/pull/639)
+* Fixed: rvmCreateVM SIGABRT during concurrent class load [PR648](https://github.com/MobiVM/robovm/pull/648)
+* Fixed: debugger - crash if method/field contains non ansi characters in name [PR647](https://github.com/MobiVM/robovm/pull/647)
+* Fixed #641: java.lang.IllegalAccessError: Attempt to access protected method from Lambda [PR646](https://github.com/MobiVM/robovm/pull/646)
+* Debugger: added support for chained fixup [PR645](https://github.com/MobiVM/robovm/pull/645)
+* Fixed: TimeoutException $classname.finalize() timed out after 10 seconds [PR643](https://github.com/MobiVM/robovm/pull/643)
 * Fixed: missing simulator arch in Idea picker [PR642](https://github.com/MobiVM/robovm/pull/642)
 * New: ios15.4 bindings [PR635](https://github.com/MobiVM/robovm/pull/635)
 * Changes: to `swiftSupport` configuration parameter [PR638](https://github.com/MobiVM/robovm/pull/638)
