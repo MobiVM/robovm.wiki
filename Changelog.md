@@ -1,6 +1,9 @@
-## Current master (2.3.17)  -- work in progress
+## Current master (2.3.19)  -- work in progress
 
-## 2.3.17, July 2022
+## 2.3.18, July 2022
+*  fix for broken 2.3.17 build
+
+## 2.3.17, July 2022 -- **RELEASE BROKEN** [details on gitter](https://gitter.im/MobiVM/robovm?at=62c46caf9f73251a2cdb3ee7)
 * Fixed: swiftSupport was picking iphoneos for m1 arm simulator and failed to link [PR 661](https://github.com/MobiVM/robovm/pull/661)
 * Fixed: crashing sideloaded app on m1 (fix for #659) [PR 660](https://github.com/MobiVM/robovm/pull/660)
 * fixed: IDEA missing OK button in directory picker [PR 663](https://github.com/MobiVM/robovm/pull/663)
