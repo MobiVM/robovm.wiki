@@ -1,4 +1,20 @@
 ## Current master (2.3.19)  -- work in progress
+* added limited support for JEP181 Nestbased access control [PR 653](https://github.com/MobiVM/robovm/pull/653)
+* iOS 16 Bindings [PR 685](https://github.com/MobiVM/robovm/pull/685)
+* fixed: [#684](https://github.com/MobiVM/robovm/issues/684) -- crash on GC when releasing object that fails to init [PR 686](https://github.com/MobiVM/robovm/pull/686)
+* added over network deployment [PR 696](https://github.com/MobiVM/robovm/pull/696)
+* support for ios-x86 arch was dropped [PR 695](https://github.com/MobiVM/robovm/pull/695)
+* support for XCFrameworks [PR 694](https://github.com/MobiVM/robovm/pull/694)
+* fixed: de-sugared ByteBuffer (java9) calls are not visible at second compilation session [PR 668](https://github.com/MobiVM/robovm/pull/668)
+* fixed [#673](https://github.com/MobiVM/robovm/issues/673) [PR 675](https://github.com/MobiVM/robovm/pull/675)
+* fixed [#682](https://github.com/MobiVM/robovm/issues/682): Subscription APIs mix NSObjectProtocol and NSObject [PR 683](https://github.com/MobiVM/robovm/pull/683)
+* fixed: [#679](https://github.com/MobiVM/robovm/issues/679) -- NPE when opening IB/Xcode [PR680](https://github.com/MobiVM/robovm/pull/680)
+* fixed: annotations are broken on 32 bit targets in 2.3.18 [PR 676](https://github.com/MobiVM/robovm/pull/676)
+* embedding Symbols into IPA to allow crashes from iTunes connect to be symbolicated [PR 674](https://github.com/MobiVM/robovm/pull/674)
+* fixed: support for classes compiled with Java18 (JDK-8272564) [PR 672](https://github.com/MobiVM/robovm/pull/672)
+* fixed: in case of simulator, embedded frameworks/dylibs were stripped for not required arches [PR 671](https://github.com/MobiVM/robovm/pull/671)
+* fixed: [#669](https://github.com/MobiVM/robovm/issues/669) Swift libraries not copied by default on 2.3.18 [PR 670](https://github.com/MobiVM/robovm/pull/670)
+* fixed: [#665](https://github.com/MobiVM/robovm/issues/665) NSNull does not implement CAAction [PR 666](https://github.com/MobiVM/robovm/pull/666)
 
 ## 2.3.18, July 2022
 *  fix for broken 2.3.17 build
