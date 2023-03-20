@@ -1,4 +1,8 @@
-## Current master (2.3.19)  -- work in progress
+## Current master (2.3.20) -- work in progress
+
+## 2.3.19, March 2023
+* changes to support Xcode14 and Idea2023.1
+* x86 code generation was removed [PR 695](https://github.com/MobiVM/robovm/pull/695)
 * added limited support for JEP181 Nestbased access control [PR 653](https://github.com/MobiVM/robovm/pull/653)
 * iOS 16 Bindings [PR 685](https://github.com/MobiVM/robovm/pull/685)
 * fixed: [#684](https://github.com/MobiVM/robovm/issues/684) -- crash on GC when releasing object that fails to init [PR 686](https://github.com/MobiVM/robovm/pull/686)
