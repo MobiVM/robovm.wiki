@@ -1,4 +1,7 @@
 ## Current master (2.3.20) -- work in progress
+* robovm.xml -- support for custom linker flags [PR 714](https://github.com/MobiVM/robovm/pull/714)
+* Gradle plugin -- better error messages [PR 707](https://github.com/MobiVM/robovm/pull/707)
+* CocoaTouch bindings 16.2 [PR 703](https://github.com/MobiVM/robovm/pull/703)
 
 ## 2.3.19, March 2023
 * changes to support Xcode14 and Idea2023.1
