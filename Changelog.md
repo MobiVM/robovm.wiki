@@ -1,4 +1,17 @@
 ## Current master (2.3.20) -- work in progress
+* fixed: Gradle plugin breaks Android build [issue 740](https://github.com/MobiVM/robovm/issues/740)
+* fixed: strict rules for elements in lists inside robovm.xml [PR730](https://github.com/MobiVM/robovm/pull/730)
+* fixed 744: delete existing IPA when packaging new one [PR745](https://github.com/MobiVM/robovm/pull/745)
+* fixed: libgdx/7212 -- crash when getting value by pointer, affected by GC [PR743](https://github.com/MobiVM/robovm/pull/743)
+* improvement: Class InvocationTargetException add throwable cause (PR741)[https://github.com/MobiVM/robovm/pull/741]
+* fixed: ByteBuffer (Java9) dessugaring removed and replaced with missing Java code [PR728](https://github.com/MobiVM/robovm/pull/728)
+* fixed: support for support JEP181(java11) [PR725](https://github.com/MobiVM/robovm/pull/725)
+* fixed: #608 NSAttributedString causes crash on next GC [PR724](https://github.com/MobiVM/robovm/pull/724)
+* `libmobiledevice` -- better logic to provide retry cycles if device is not ready [PR726](https://github.com/MobiVM/robovm/pull/726) 
+* fixed: `xcFramework` are now merged from robo-pods `robovm.xml` [PR727](https://github.com/MobiVM/robovm/pull/727)
+* `actool`: support for `alt-icon` and other options [PR718](https://github.com/MobiVM/robovm/pull/718)
+* support for `iOS Simulator` `os.name` property [PR719](https://github.com/MobiVM/robovm/pull/719)
+* putDouble/gettDouble in Unsafe [PR715](https://github.com/MobiVM/robovm/pull/715)
 * support for building using Java 19 [PR 709](https://github.com/MobiVM/robovm/pull/709)
 * robovm.xml -- support for custom linker flags [PR 714](https://github.com/MobiVM/robovm/pull/714)
 * Gradle plugin -- better error messages [PR 707](https://github.com/MobiVM/robovm/pull/707)
