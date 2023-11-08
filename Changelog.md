@@ -1,4 +1,9 @@
-## Current master (2.3.20) -- work in progress
+## Current master (2.3.21) -- work in progress
+* fixed: ObjCProtocol to NSObject promoter in case of private classes  and multiple constructors [PR753](https://github.com/MobiVM/robovm/pull/753) 
+* workaround: idea debugger doesn't stop in Inner classes that extends from ObjCObject [PR754](https://github.com/MobiVM/robovm/pull/754) 
+
+## 2.3.20, September 2023
+* improvement: Class InvocationTargetException add throawable cause [PR741](https://github.com/MobiVM/robovm/pull/741)
 * fixed: Gradle plugin breaks Android build [issue 740](https://github.com/MobiVM/robovm/issues/740)
 * fixed: strict rules for elements in lists inside robovm.xml [PR730](https://github.com/MobiVM/robovm/pull/730)
 * fixed 744: delete existing IPA when packaging new one [PR745](https://github.com/MobiVM/robovm/pull/745)
