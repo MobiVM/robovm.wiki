@@ -1,4 +1,10 @@
 ## Current master (2.3.21) -- work in progress
+* idea plugin: maintenance - 2024.1 eap support [PR769](https://github.com/MobiVM/robovm/pull/769)
+* fixed: idea run configuration -- preferred simulator type was not working [PR768](https://github.com/MobiVM/robovm/pull/768)
+* iOS 17 bindings [PR758](https://github.com/MobiVM/robovm/pull/758)
+* Run config enhancements - validation and error checks [PR761](https://github.com/MobiVM/robovm/pull/761)(https://github.com/MobiVM/robovm/commit/204304fd1739929300b67536acf1d9ad52600c86)
+* fixed: idea 2023.3 -- missing RoboVM menu [PR762](https://github.com/MobiVM/robovm/pull/762)
+* fixed: device deployment -- fails to pick exact device if multiple is connected [PR759](https://github.com/MobiVM/robovm/pull/759)
 * fixed: ObjCProtocol to NSObject promoter in case of private classes  and multiple constructors [PR753](https://github.com/MobiVM/robovm/pull/753) 
 * workaround: idea debugger doesn't stop in Inner classes that extends from ObjCObject [PR754](https://github.com/MobiVM/robovm/pull/754) 
 
