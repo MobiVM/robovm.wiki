@@ -1,4 +1,8 @@
-## Current master (2.3.21) -- work in progress
+## Current master (2.3.22) -- work in progress
+* Support publishing Gradle plugin marker artifact [PR766](https://github.com/MobiVM/robovm/pull/766)
+* Transforms unknown dynamic invoke into NoSuchMethodError [PR764](https://github.com/MobiVM/robovm/pull/764)
+
+## 2.3.21, February 2024
 * idea plugin: maintenance - 2024.1 eap support [PR769](https://github.com/MobiVM/robovm/pull/769)
 * fixed: idea run configuration -- preferred simulator type was not working [PR768](https://github.com/MobiVM/robovm/pull/768)
 * iOS 17 bindings [PR758](https://github.com/MobiVM/robovm/pull/758)
