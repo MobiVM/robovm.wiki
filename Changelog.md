@@ -1,4 +1,13 @@
 ## Current master (2.3.22) -- work in progress
+* Implement static hashcode functions for scalar types [PR791](https://github.com/MobiVM/robovm/pull/791)
+* fixed: compilation failed due swift lib not found (libswiftXPC.dylib is not found in swift paths) [#783](https://github.com/MobiVM/robovm/pull/783)
+* fixed: SSL session caching/reusing disabled to prevent memory corruption [#785](https://github.com/MobiVM/robovm/pull/785)
+* fixed: ObjCClassNotFoundException when marshaling protocols implemented in pure Swift classes [PR784](https://github.com/MobiVM/robovm/pull/784)
+* fixed: idea -- manual adding of RoboVM SDK from File/Project structure [PR781](https://github.com/MobiVM/robovm/pull/781)
+* fixed: broken VM compilation of old code with recent clang-1500.3.9.4 [PR773](https://github.com/MobiVM/robovm/pull/773)
+* fixed: gradle plugin failed to be deployed [PR780](https://github.com/MobiVM/robovm/pull/780)
+* fixed: [#778](https://github.com/MobiVM/robovm/issues/778) Idea run dialog was not saving Sim details if no device is attached and selected in preferred device udid [PR779](https://github.com/MobiVM/robovm/pull/779)
+Beta
 * Support publishing Gradle plugin marker artifact [PR766](https://github.com/MobiVM/robovm/pull/766)
 * Transforms unknown dynamic invoke into NoSuchMethodError [PR764](https://github.com/MobiVM/robovm/pull/764)
 
@@ -6,7 +15,7 @@
 * idea plugin: maintenance - 2024.1 eap support [PR769](https://github.com/MobiVM/robovm/pull/769)
 * fixed: idea run configuration -- preferred simulator type was not working [PR768](https://github.com/MobiVM/robovm/pull/768)
 * iOS 17 bindings [PR758](https://github.com/MobiVM/robovm/pull/758)
-* Run config enhancements - validation and error checks [PR761](https://github.com/MobiVM/robovm/pull/761)(https://github.com/MobiVM/robovm/commit/204304fd1739929300b67536acf1d9ad52600c86)
+* Run config enhancements - validation and error checks [PR761](https://github.com/MobiVM/robovm/pull/761)
 * fixed: idea 2023.3 -- missing RoboVM menu [PR762](https://github.com/MobiVM/robovm/pull/762)
 * fixed: device deployment -- fails to pick exact device if multiple is connected [PR759](https://github.com/MobiVM/robovm/pull/759)
 * fixed: ObjCProtocol to NSObject promoter in case of private classes  and multiple constructors [PR753](https://github.com/MobiVM/robovm/pull/753) 
@@ -18,7 +27,6 @@
 * fixed: strict rules for elements in lists inside robovm.xml [PR730](https://github.com/MobiVM/robovm/pull/730)
 * fixed 744: delete existing IPA when packaging new one [PR745](https://github.com/MobiVM/robovm/pull/745)
 * fixed: libgdx/7212 -- crash when getting value by pointer, affected by GC [PR743](https://github.com/MobiVM/robovm/pull/743)
-* improvement: Class InvocationTargetException add throwable cause (PR741)[https://github.com/MobiVM/robovm/pull/741]
 * fixed: ByteBuffer (Java9) dessugaring removed and replaced with missing Java code [PR728](https://github.com/MobiVM/robovm/pull/728)
 * fixed: support for support JEP181(java11) [PR725](https://github.com/MobiVM/robovm/pull/725)
 * fixed: #608 NSAttributedString causes crash on next GC [PR724](https://github.com/MobiVM/robovm/pull/724)
