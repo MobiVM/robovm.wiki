@@ -1,4 +1,10 @@
-## Current master (2.3.22) -- work in progress
+## Current master (2.3.24) -- work in progress
+* Intellij tool window icon colors were updated, fixed [#608](https://github.com/MobiVM/robovm/issues/806)
+
+## 2.3.23, February 2025
+* Xcode 16 support [#797](https://github.com/MobiVM/robovm/pull/797)
+
+## 2.3.22, September 2024
 * Implement static hashcode functions for scalar types [PR791](https://github.com/MobiVM/robovm/pull/791)
 * fixed: compilation failed due swift lib not found (libswiftXPC.dylib is not found in swift paths) [#783](https://github.com/MobiVM/robovm/pull/783)
 * fixed: SSL session caching/reusing disabled to prevent memory corruption [#785](https://github.com/MobiVM/robovm/pull/785)
