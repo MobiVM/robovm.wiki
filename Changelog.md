@@ -4,6 +4,7 @@
 * Interface Builder: maintenance to make it working in 2025 [#788](https://github.com/MobiVM/robovm/pull/788)
 * Gradle plugin: allows to pass arguments when launching app [#789](https://github.com/MobiVM/robovm/pull/789) 
 * simctl launch: switched to --console-pty to workaround 16Kb PIPE buffer limitation [#811](https://github.com/MobiVM/robovm/pull/811), fixed [798 ](https://github.com/MobiVM/robovm/issues/798)
+* GC: number of Java+Native threads boost to 1024 (was 256) [#810](https://github.com/MobiVM/robovm/pull/810), fixes [#583](https://github.com/MobiVM/robovm/issues/583)
 * Intellij tool window icon colors were updated, fixed [#608](https://github.com/MobiVM/robovm/issues/806)
 
 ## 2.3.23, February 2025
