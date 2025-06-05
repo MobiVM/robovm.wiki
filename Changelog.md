@@ -1,4 +1,9 @@
 ## Current master (2.3.24) -- work in progress
+* armv7/32bit support is removed ! [#809](https://github.com/MobiVM/robovm/pull/809)
+* Gradle plugin: propagating gradle properties to config.properties [#794](https://github.com/MobiVM/robovm/pull/794)
+* Interface Builder: maintenance to make it working in 2025 [#788](https://github.com/MobiVM/robovm/pull/788)
+* Gradle plugin: allows to pass arguments when launching app [#789](https://github.com/MobiVM/robovm/pull/789) 
+* simctl launch: switched to --console-pty to workaround 16Kb PIPE buffer limitation [#811](https://github.com/MobiVM/robovm/pull/811), fixed [798 ](https://github.com/MobiVM/robovm/issues/798)
 * Intellij tool window icon colors were updated, fixed [#608](https://github.com/MobiVM/robovm/issues/806)
 
 ## 2.3.23, February 2025
