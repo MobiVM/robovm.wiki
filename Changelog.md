@@ -1,5 +1,10 @@
 ## Current master (2.3.24) -- work in progress
+* fixed: [Idea plugin] RoboVM should compile with Runtime class path [#817](https://github.com/MobiVM/robovm/pull/817)
+* reverted [#754](https://github.com/MobiVM/robovm/pull/754): as it breaks NSObject initialisation in specific cases [815](https://github.com/MobiVM/robovm/pull/815)
+* fixed: debugger crash Cannot read the array length because "interfaces" is null [#816](https://github.com/MobiVM/robovm/pull/816)
+* fixed: a crash when running remove debug  [#812](https://github.com/MobiVM/robovm/pull/812)
 * armv7/32bit support is removed ! [#809](https://github.com/MobiVM/robovm/pull/809)
+* massive Idea Plugin maintenance (RoboVM facet) [#808](https://github.com/MobiVM/robovm/pull/808)
 * Gradle plugin: propagating gradle properties to config.properties [#794](https://github.com/MobiVM/robovm/pull/794)
 * Interface Builder: maintenance to make it working in 2025 [#788](https://github.com/MobiVM/robovm/pull/788)
 * Gradle plugin: allows to pass arguments when launching app [#789](https://github.com/MobiVM/robovm/pull/789) 
