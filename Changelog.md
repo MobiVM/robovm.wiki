@@ -1,4 +1,7 @@
-## Current master (2.3.24) -- work in progress
+## Current master (2.3.25) -- work in progress
+
+## 2.3.24, November, 2025
+* migrated to Central Sonatype release deployment [#807]https://github.com/MobiVM/robovm/issues/807, [#824](https://github.com/MobiVM/robovm/pull/824/files)
 * fixed: [Idea plugin] RoboVM should compile with Runtime class path [#817](https://github.com/MobiVM/robovm/pull/817)
 * reverted [#754](https://github.com/MobiVM/robovm/pull/754): as it breaks NSObject initialisation in specific cases [815](https://github.com/MobiVM/robovm/pull/815)
 * fixed: debugger crash Cannot read the array length because "interfaces" is null [#816](https://github.com/MobiVM/robovm/pull/816)
