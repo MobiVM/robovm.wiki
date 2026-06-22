@@ -1,7 +1,13 @@
-## Current master (2.3.25) -- work in progress
+## Current master (2.3.26) -- work in progress
+
+## 2.3.25, June, 2026
+* support for launching on ios17+ devices [#830](https://github.com/MobiVM/robovm/pull/830)
+* support for recent Intellij Idea/AndroidStudio [#835](https://github.com/MobiVM/robovm/pull/835), [836](https://github.com/MobiVM/robovm/pull/836)
+* improvement: IdeaPlugin -- excluding "robovm-build" from content root [#839](https://github.com/MobiVM/robovm/pull/839)
+
 
 ## 2.3.24, November, 2025
-* migrated to Central Sonatype release deployment [#807]https://github.com/MobiVM/robovm/issues/807, [#824](https://github.com/MobiVM/robovm/pull/824/files)
+* migrated to Central Sonatype release deployment [#807](https://github.com/MobiVM/robovm/issues/807), [#824](https://github.com/MobiVM/robovm/pull/824/files)
 * fixed: [Idea plugin] RoboVM should compile with Runtime class path [#817](https://github.com/MobiVM/robovm/pull/817)
 * reverted [#754](https://github.com/MobiVM/robovm/pull/754): as it breaks NSObject initialisation in specific cases [815](https://github.com/MobiVM/robovm/pull/815)
 * fixed: debugger crash Cannot read the array length because "interfaces" is null [#816](https://github.com/MobiVM/robovm/pull/816)
