@@ -1,10 +1,24 @@
 ## Current master (2.3.26) -- work in progress
+* support for os/log [#828](https://github.com/MobiVM/robovm/pull/828)
+* reduced number of warnings in build flow [#856](https://github.com/MobiVM/robovm/pull/856)
+* idea plugin: removing RoboVM facet leftovers from ios module, when adding to ios-main [#857](https://github.com/MobiVM/robovm/pull/857)
+* reduced javadocs footprint 243M -> 180M [#853](https://github.com/MobiVM/robovm/pull/853)
+* @CustomClass: allowing dots in custom name, full class file name by default [#851](https://github.com/MobiVM/robovm/pull/851)
+* added support to preload @CustomClass [#846](https://github.com/MobiVM/robovm/pull/846)
+* idea plugin: maintenance, migration to platform plugin v2, fixes for crashes/failures due SDK missing
+[#849](https://github.com/MobiVM/robovm/pull/849)
+* fix: mirror os_log and NSLog messages to stderr when launching from robovm plugins [#845](https://github.com/MobiVM/robovm/pull/845)
+* fixed: ObjC -- concurrency issues in heavy-duty environment [#821](https://github.com/MobiVM/robovm/pull/821)
+* fixed: GC wrongly marks classes if Struct is not included into the build [#818](https://github.com/MobiVM/robovm/pull/818)
+* fixed: shared libraries (dylibs) were not copied into binary [#829](https://github.com/MobiVM/robovm/pull/829)
+* CocoaTouch: iOS 26 bindings [#820](https://github.com/MobiVM/robovm/pull/820)
+* refactored: launchers. deployment for both old and new iOS devices [#837](https://github.com/MobiVM/robovm/pull/837)
+* fixed: debugger crash on ios26, "Too many root sets" [#838](https://github.com/MobiVM/robovm/pull/838)
 
 ## 2.3.25, June, 2026
 * support for launching on ios17+ devices [#830](https://github.com/MobiVM/robovm/pull/830)
 * support for recent Intellij Idea/AndroidStudio [#835](https://github.com/MobiVM/robovm/pull/835), [836](https://github.com/MobiVM/robovm/pull/836)
 * improvement: IdeaPlugin -- excluding "robovm-build" from content root [#839](https://github.com/MobiVM/robovm/pull/839)
-
 
 ## 2.3.24, November, 2025
 * migrated to Central Sonatype release deployment [#807](https://github.com/MobiVM/robovm/issues/807), [#824](https://github.com/MobiVM/robovm/pull/824/files)
