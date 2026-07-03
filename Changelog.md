@@ -1,5 +1,5 @@
 ## Current master (2.3.26) -- work in progress
-* * iOS App Without Storyboard template replaced with App with UIScene life-cycle to meet today requirements
+* iOS App Without Storyboard template replaced with App with UIScene life-cycle to meet today requirements
 [#852](https://github.com/MobiVM/robovm/pull/852)
 * support for os/log [#828](https://github.com/MobiVM/robovm/pull/828)
 * reduced number of warnings in build flow [#856](https://github.com/MobiVM/robovm/pull/856)
