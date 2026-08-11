@@ -1,4 +1,9 @@
-## Current master (2.3.26) -- work in progress
+## Current master (2.3.27) -- work in progress
+* idea plugin: deployment folder changed from idea to com.mobidevelop.robovm.intellij + fixes [#861](https://github.com/MobiVM/robovm/pull/861)
+* iOS 26.2 bindings [#864](https://github.com/MobiVM/robovm/pull/864)
+
+## 2.3.26, August, 2026
+* fixed: robovm build fails if project uses configuration cache [#866](https://github.com/MobiVM/robovm/pull/866)
 * iOS App Without Storyboard template replaced with App with UIScene life-cycle to meet today requirements
 [#852](https://github.com/MobiVM/robovm/pull/852)
 * support for os/log [#828](https://github.com/MobiVM/robovm/pull/828)
