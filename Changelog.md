@@ -1,6 +1,16 @@
-## Current master (2.3.27) -- work in progress
+## Current master (2.3.27-SNAPSHOT) -- work in progress
 * idea plugin: deployment folder changed from idea to com.mobidevelop.robovm.intellij + fixes [#861](https://github.com/MobiVM/robovm/pull/861)
 * iOS 26.2 bindings [#864](https://github.com/MobiVM/robovm/pull/864)
+
+## 3.0.0, September, 2026
+Experimental [RoboVMx 10.2.2.5](https://github.com/robovmx/robovmx/releases/tag/x2-libcore12-v10.2.2.5-20260806) on top of MobiVM 2.3.26.
+Completely new Runtime based on Libcore12 with Java10/11 support. 
+Also includes following changes:
+* ios launcher: deployment over wifi and device mirroring - #874
+ [PR874](https://github.com/MobiVM/robovm/pull/874)
+* Idea plugin: run configuration -- allows to select Auto in device UDID section [PR869](https://github.com/MobiVM/robovm/pull/869)
+* iOS 26.2 bindings [#864](https://github.com/MobiVM/robovm/pull/864)
+* idea plugin: deployment folder changed from idea to com.mobidevelop.robovm.intellij + fixes [#861](https://github.com/MobiVM/robovm/pull/861)
 
 ## 2.3.26, August, 2026
 * fixed: robovm build fails if project uses configuration cache [#866](https://github.com/MobiVM/robovm/pull/866)
