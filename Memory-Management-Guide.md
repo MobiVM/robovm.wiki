@@ -6,7 +6,7 @@ As I found out, when developing with Obj-c there are two major ways to manage me
 
 ## Doing Memory Management yourself
 
-when doing it yourself you have to work with retain and release to get it done right. I have not done it myself, but I did some research of it. According to the documentation when you call retain on an object you prevent it from being deallocated (so it will not be removed from the memory). Internally there is a counter that keeps track on how many different parts of your program want to keep that Object. 
+When doing it yourself you have to work with retain and release to get it done right. I have not done it myself, but I did some research of it. According to the documentation when you call retain on an object you prevent it from being deallocated (so it will not be removed from the memory). Internally there is a counter that keeps track on how many different parts of your program want to keep that Object. 
 
 Once you no longer need it you call release on the object. This decreases the counter. Once it reaches 0 the object may get deallocated. 
 
