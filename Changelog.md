@@ -1,6 +1,23 @@
+## Current dev/3.0.0 (3.0.1-SNAPSHOT) -- work in progress
+* fixed: [3.0.0] VM native build when using Xcode27 [#896](https://github.com/MobiVM/robovm/pull/896)
+* fixed: #884 [3.0.0] StructTimespec: tv_nsec value -350912000 is not in [0, 999999999] on some old devices [#892](https://github.com/MobiVM/robovm/pull/892)
+* fixed: #883 [3.0.0] File.createTempFile doesn't work on ios device [#893](https://github.com/MobiVM/robovm/pull/893)
+
 ## Current master (2.3.27-SNAPSHOT) -- work in progress
 * idea plugin: deployment folder changed from idea to com.mobidevelop.robovm.intellij + fixes [#861](https://github.com/MobiVM/robovm/pull/861)
 * iOS 26.2 bindings [#864](https://github.com/MobiVM/robovm/pull/864)
+* ios launcher: depoyment over wifi and device mirroring [#873](https://github.com/MobiVM/robovm/pull/873)
+* CocoaTouch: ios27 bindings [#878](https://github.com/MobiVM/robovm/pull/878)
+* fixed: Executor losing process output after exit [#886](https://github.com/MobiVM/robovm/pull/886)
+* fixed: XCFramework macOS slices being ignored [#887](https://github.com/MobiVM/robovm/pull/887)
+* fixed: #882 libimobiledevice: crashes when DeviceSupport is missing [#885](https://github.com/MobiVM/robovm/pull/885)
+* force-loading static libraries from XCFrameworks [#888](https://github.com/MobiVM/robovm/pull/888)
+* fixed: NegativeArraySizeException when NewStringUTF invoked with 4-byte UTF (for ex. emoji) [#889](https://github.com/MobiVM/robovm/pull/889)
+* fixed: #880 xcode27: bring simulator to front doesn't work when launching app [#890](https://github.com/MobiVM/robovm/pull/890)
+* fixed: #881 xcode27: devicectl mix both simulators and device in the output [#891](https://github.com/MobiVM/robovm/pull/891)
+* fixed: VM native build when using Xcode27 [#894](https://github.com/MobiVM/robovm/pull/894)
+* Proguard: Add ability to configure classpathEntries from gradle [#634](https://github.com/MobiVM/robovm/pull/634)
+
 
 ## 3.0.0, September, 2026
 Experimental [RoboVMx 10.2.2.5](https://github.com/robovmx/robovmx/releases/tag/x2-libcore12-v10.2.2.5-20260806) on top of MobiVM 2.3.26.
