@@ -1,4 +1,5 @@
 ## Current dev/3.0.0 (3.0.1-SNAPSHOT) -- work in progress
+* fixed: [3.0.1] can't listen on mDNS port anymore [#911](https://github.com/MobiVM/robovm/pull/911)
 * fixed: [3.0.1] crash in BufferMarshalers uses old (LC4.4) Buffer.effectiveDirectAddress [#908](https://github.com/MobiVM/robovm/pull/908)
 * fixed: [3.0.1-SNAPSHOT] [#905](https://github.com/MobiVM/robovm/issues/905) Crash using FileChannel.transferTo
 * fixed: [3.0.0] VM native build when using Xcode27 [#896](https://github.com/MobiVM/robovm/pull/896)
