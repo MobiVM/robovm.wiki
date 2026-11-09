@@ -1,4 +1,6 @@
 ## Current dev/3.0.0 (3.0.1-SNAPSHOT) -- work in progress
+* fixed: [3.0.1] crash in BufferMarshalers uses old (LC4.4) Buffer.effectiveDirectAddress [#908](https://github.com/MobiVM/robovm/pull/908)
+* fixed: [3.0.1-SNAPSHOT] [#905](https://github.com/MobiVM/robovm/issues/905) Crash using FileChannel.transferTo
 * fixed: [3.0.0] VM native build when using Xcode27 [#896](https://github.com/MobiVM/robovm/pull/896)
 * fixed: #884 [3.0.0] StructTimespec: tv_nsec value -350912000 is not in [0, 999999999] on some old devices [#892](https://github.com/MobiVM/robovm/pull/892)
 * fixed: #883 [3.0.0] File.createTempFile doesn't work on ios device [#893](https://github.com/MobiVM/robovm/pull/893)
@@ -12,7 +14,10 @@
 * fixed: #881 xcode27: devicectl mix both simulators and device in the output [#891](https://github.com/MobiVM/robovm/pull/891)
 * Proguard: Add ability to configure classpathEntries from gradle [#634](https://github.com/MobiVM/robovm/pull/634)
 
-## Current master (2.3.27-SNAPSHOT) -- work in progress
+## Current master (2.3.28-SNAPSHOT) -- work in progress
+
+
+## 2.3.27, November, 2026
 * idea plugin: deployment folder changed from idea to com.mobidevelop.robovm.intellij + fixes [#861](https://github.com/MobiVM/robovm/pull/861)
 * iOS 26.2 bindings [#864](https://github.com/MobiVM/robovm/pull/864)
 * ios launcher: depoyment over wifi and device mirroring [#873](https://github.com/MobiVM/robovm/pull/873)
