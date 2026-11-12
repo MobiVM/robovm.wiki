@@ -1,4 +1,7 @@
-## Current dev/3.0.0 (3.0.1-SNAPSHOT) -- work in progress
+## Current master (2.3.28-SNAPSHOT) -- work in progress
+## Current dev/3.0.0 (3.0.2-SNAPSHOT) -- work in progress
+
+## 3.0.1, November, 2026
 * fixed: [3.0.1] can't listen on mDNS port anymore [#911](https://github.com/MobiVM/robovm/pull/911)
 * fixed: [3.0.1] crash in BufferMarshalers uses old (LC4.4) Buffer.effectiveDirectAddress [#908](https://github.com/MobiVM/robovm/pull/908)
 * fixed: [3.0.1-SNAPSHOT] [#905](https://github.com/MobiVM/robovm/issues/905) Crash using FileChannel.transferTo
@@ -14,8 +17,6 @@
 * fixed: #880 xcode27: bring simulator to front doesn't work when launching app [#890](https://github.com/MobiVM/robovm/pull/890)
 * fixed: #881 xcode27: devicectl mix both simulators and device in the output [#891](https://github.com/MobiVM/robovm/pull/891)
 * Proguard: Add ability to configure classpathEntries from gradle [#634](https://github.com/MobiVM/robovm/pull/634)
-
-## Current master (2.3.28-SNAPSHOT) -- work in progress
 
 
 ## 2.3.27, November, 2026
