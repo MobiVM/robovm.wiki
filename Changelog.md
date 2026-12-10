@@ -1,5 +1,9 @@
 ## Current master (2.3.28-SNAPSHOT) -- work in progress
-## Current dev/3.0.0 (3.0.2-SNAPSHOT) -- work in progress
+## Current dev/3.0.0 (3.1.x-SNAPSHOT) -- work in progress
+
+## 3.0.2, December, 2026
+* fixed: [#912](https://github.com/MobiVM/robovm/issues/912) socket accept produces non blocking socket - [#913](https://github.com/MobiVM/robovm/pull/913)
+* idea plugin: maintenance and compatibility with 2026.3 - [#916](https://github.com/MobiVM/robovm/pull/916)
 
 ## 3.0.1, November, 2026
 * fixed: [3.0.1] can't listen on mDNS port anymore [#911](https://github.com/MobiVM/robovm/pull/911)
